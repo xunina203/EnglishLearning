@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日商务英语口语练习</title>
+  <style>
+    :root {
+      --ink: #17211d;
+      --muted: #617069;
+      --paper: #f6f0e5;
+      --panel: #fffaf0;
+      --green: #426f5c;
+      --green-soft: #dceee5;
+      --orange: #c85d3d;
+      --yellow: #d8a63c;
+      --line: rgba(23, 33, 29, 0.15);
+      --shadow: 0 18px 48px rgba(23, 33, 29, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Avenir Next", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background:
+        linear-gradient(120deg, rgba(220, 238, 229, 0.84), transparent 34%),
+        linear-gradient(250deg, rgba(216, 166, 60, 0.18), transparent 38%),
+        repeating-linear-gradient(90deg, rgba(23, 33, 29, 0.036) 0 1px, transparent 1px 68px),
+        var(--paper);
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .shell {
+      width: min(1220px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 42px 0 64px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+      gap: 28px;
+      align-items: stretch;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--green);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2 {
+      font-family: "Georgia", "Songti SC", serif;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 800px;
+      font-size: clamp(2.35rem, 6vw, 5.2rem);
+      line-height: 0.98;
+    }
+
+    .lead {
+      max-width: 760px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.82;
+    }
+
+    .hero-panel {
+      display: grid;
+      align-content: end;
+      min-height: 300px;
+      padding: 26px;
+      color: #fffdf7;
+      background:
+        linear-gradient(150deg, rgba(66, 111, 92, 0.94), rgba(23, 33, 29, 0.76)),
+        url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80") center / cover;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-panel strong {
+      display: block;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1;
+    }
+
+    .hero-panel span {
+      display: block;
+      margin-top: 12px;
+      color: rgba(255, 253, 247, 0.84);
+      line-height: 1.7;
+    }
+
+    .notice {
+      margin: 0 0 18px;
+      padding: 14px 16px;
+      border: 1px solid rgba(66, 111, 92, 0.25);
+      background: rgba(220, 238, 229, 0.75);
+      color: var(--green);
+      line-height: 1.65;
+    }
+
+    .day-tabs {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 24px;
+      padding: 14px 0;
+      background: rgba(246, 240, 229, 0.93);
+      border-bottom: 1px solid rgba(23, 33, 29, 0.08);
+      backdrop-filter: blur(14px);
+    }
+
+    .day-tab,
+    .nav-button,
+    .speak {
+      min-height: 38px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .day-tab {
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: rgba(255, 250, 240, 0.82);
+      transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+    }
+
+    .day-tab:hover,
+    .day-tab.is-active {
+      transform: translateY(-1px);
+      border-color: rgba(66, 111, 92, 0.5);
+      background: var(--green-soft);
+    }
+
+    .day-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+      margin: 28px 0 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+      line-height: 1.1;
+    }
+
+    .day-focus {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .day-nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .nav-button {
+      padding: 0 14px;
+      border: 1px solid rgba(66, 111, 92, 0.35);
+      color: var(--green);
+      background: transparent;
+    }
+
+    .nav-button:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      display: grid;
+      gap: 18px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      background: rgba(255, 250, 240, 0.88);
+      box-shadow: 0 14px 38px rgba(23, 33, 29, 0.08);
+    }
+
+    .card:nth-child(2n) {
+      background: rgba(238, 247, 241, 0.9);
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .tag {
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: #fffaf0;
+      background: var(--green);
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .sentence {
+      margin: 0;
+      font-family: "Georgia", "Times New Roman", serif;
+      font-size: 1.38rem;
+      line-height: 1.42;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .speak {
+      padding: 0 14px;
+      border: 1px solid rgba(66, 111, 92, 0.4);
+      color: #fffdf7;
+      background: var(--green);
+    }
+
+    .speak.secondary {
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .block {
+      display: grid;
+      gap: 8px;
+    }
+
+    h3 {
+      margin: 0;
+      color: var(--green);
+      font-size: 0.92rem;
+      letter-spacing: 0.02em;
+    }
+
+    .translation,
+    .explain,
+    .pronunciation {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.76;
+    }
+
+    .pronunciation strong {
+      color: var(--orange);
+    }
+
+    .words {
+      display: grid;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .words li {
+      display: grid;
+      grid-template-columns: minmax(118px, 0.75fr) minmax(0, 1.25fr);
+      gap: 10px;
+      padding-top: 7px;
+      border-top: 1px solid rgba(23, 33, 29, 0.08);
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .words strong {
+      color: var(--ink);
+    }
+
+    .routine {
+      margin-top: 32px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: rgba(255, 250, 240, 0.84);
+    }
+
+    .routine p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.78;
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .grid,
+      .day-header {
+        grid-template-columns: 1fr;
+      }
+
+      .day-nav {
+        justify-content: start;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .shell {
+        width: min(100% - 24px, 560px);
+        padding-top: 26px;
+      }
+
+      .day-tabs {
+        position: static;
+      }
+
+      .hero-panel {
+        min-height: 230px;
+      }
+
+      .sentence {
+        font-size: 1.22rem;
+      }
+
+      .words li {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Daily Business English</p>
+        <h1>每日商务英语口语练习</h1>
+        <p class="lead">按学习规划拆成 6 天分页，每天 4 句。每句包含浏览器朗读、停顿切分、重读提示、句子翻译、重点词义和长难句解释。</p>
+      </div>
+      <div class="hero-panel" aria-label="制造业办公与生产协作图片">
+        <strong>6 Days</strong>
+        <span>从自我介绍到交期、库存、会议、问题解决和面试表达，每天练完一页。</span>
+      </div>
+    </header>
+
+    <p class="notice">读音说明：上一版整句 IPA 容易出现误差，这一版以浏览器美式朗读为准；文字部分只保留停顿、重读和易错音提示。练习时先听“正常朗读”，再听“慢速朗读”，最后自己录音复盘。</p>
+
+    <nav class="day-tabs" id="dayTabs" aria-label="每日分页"></nav>
+
+    <section class="day-header" aria-live="polite">
+      <div>
+        <h2 id="dayTitle"></h2>
+        <p class="day-focus" id="dayFocus"></p>
+      </div>
+      <div class="day-nav">
+        <button class="nav-button" id="previousDay">上一天</button>
+        <button class="nav-button" id="nextDay">下一天</button>
+      </div>
+    </section>
+
+    <section class="grid" id="cards" aria-label="每日句子卡片"></section>
+
+    <section class="routine">
+      <h2>每天怎么练</h2>
+      <p>第一遍只听，不看中文；第二遍跟读，注意停顿和重读；第三遍遮住翻译自己说。最后把句子里的 supplier、order、delivery date、production plan 换成你的真实工作或求职经历。</p>
+    </section>
+  </main>
+
+  <script>
+    const days = [
+      {
+        title: "Day 1：自我介绍和求职目标",
+        focus: "目标：能说清楚自己想进外企制造业供应链方向，并表达职业发展意愿。",
+        tag: "基础表达",
+        sentences: [
+          {
+            text: "I am interested in supply chain and manufacturing operations.",
+            translation: "我对供应链和制造业运营感兴趣。",
+            pronunciation: "停顿：I am interested / in supply chain / and manufacturing operations. 重读：interested, supply chain, operations。易错：interested 常读成三段，manufacturing 不要漏掉中间的 fac。",
+            words: [["interested in", "对……感兴趣"], ["supply chain", "供应链"], ["manufacturing operations", "制造业运营"]],
+            explain: "主干是 I am interested in...，后面接两个并列方向：supply chain 和 manufacturing operations。面试开头可直接使用。"
+          },
+          {
+            text: "I would like to develop my career in a foreign manufacturing company.",
+            translation: "我想在一家外资制造业公司发展我的职业。",
+            pronunciation: "停顿：I would like to develop my career / in a foreign manufacturing company. 重读：develop, career, foreign, manufacturing。易错：would like to 连读时像 would-like-tə。",
+            words: [["would like to", "想要，语气比 want 更礼貌"], ["develop my career", "发展职业生涯"], ["foreign manufacturing company", "外资制造业公司"]],
+            explain: "I would like to do 用来表达职业目标，比 I want to 更正式。in 后面说明你希望进入的行业和公司类型。"
+          },
+          {
+            text: "I am good at communication, follow-up, and problem-solving.",
+            translation: "我擅长沟通、跟进和解决问题。",
+            pronunciation: "停顿：I am good at communication / follow-up / and problem-solving. 重读：communication, follow-up, problem-solving。易错：communication 重音在 ca 后面的 ni 音节上。",
+            words: [["be good at", "擅长"], ["follow-up", "跟进"], ["problem-solving", "解决问题"]],
+            explain: "be good at 后面接名词或动名词。这里用三个并列能力，适合面试中简洁展示个人优势。"
+          },
+          {
+            text: "My main responsibility is to coordinate tasks and follow up on progress.",
+            translation: "我的主要职责是协调任务并跟进进度。",
+            pronunciation: "停顿：My main responsibility is / to coordinate tasks / and follow up on progress. 重读：responsibility, coordinate, follow up, progress。易错：coordinate 可以读成 co-OR-di-nate，重音靠前。",
+            words: [["main responsibility", "主要职责"], ["coordinate", "协调"], ["follow up on progress", "跟进进度"]],
+            explain: "句子结构是 My main responsibility is to do...，to 后面并列两个动作 coordinate 和 follow up。"
+          }
+        ]
+      },
+      {
+        title: "Day 2：日常办公和确认信息",
+        focus: "目标：能礼貌确认信息、说明下一步，并在不确定时自然回应。",
+        tag: "基础沟通",
+        sentences: [
+          {
+            text: "Let me double-check the details and get back to you by the end of today.",
+            translation: "让我再确认一下细节，并在今天结束前回复你。",
+            pronunciation: "停顿：Let me double-check the details / and get back to you / by the end of today. 重读：double-check, details, get back, today。易错：details 美式常读 DEE-tails。",
+            words: [["double-check", "再次确认"], ["details", "细节"], ["get back to you", "回复你"]],
+            explain: "Let me + 动词原形是很自然的商务表达。by the end of today 明确回复截止时间。"
+          },
+          {
+            text: "Could you please clarify the requirement before we move forward?",
+            translation: "在我们继续推进之前，能否请你说明一下需求？",
+            pronunciation: "停顿：Could you please clarify the requirement / before we move forward? 重读：clarify, requirement, move forward。易错：requirement 中间的 quire 发音要完整。",
+            words: [["clarify", "澄清，说明清楚"], ["requirement", "需求，要求"], ["move forward", "继续推进"]],
+            explain: "Could you please... 是礼貌请求。before 引导时间从句，表示先确认需求，再推进工作。"
+          },
+          {
+            text: "Could you share the updated information with me before tomorrow morning?",
+            translation: "你能在明早前把更新后的信息发给我吗？",
+            pronunciation: "停顿：Could you share the updated information / with me / before tomorrow morning? 重读：share, updated, information, tomorrow。易错：information 重音在 ma 前面的音节。",
+            words: [["updated information", "更新后的信息"], ["share with me", "分享给我"], ["before tomorrow morning", "明早前"]],
+            explain: "share something with somebody 是固定搭配。before tomorrow morning 给对方明确时间点。"
+          },
+          {
+            text: "From my understanding, the next step is to confirm the timeline with all related teams.",
+            translation: "根据我的理解，下一步是和所有相关团队确认时间线。",
+            pronunciation: "停顿：From my understanding / the next step is / to confirm the timeline / with all related teams. 重读：understanding, next step, confirm, timeline。易错：related 中间 la 要读清楚。",
+            words: [["from my understanding", "根据我的理解"], ["timeline", "时间线，时间安排"], ["related teams", "相关团队"]],
+            explain: "From my understanding 是会议里很实用的缓冲表达。主干是 the next step is to confirm...。"
+          }
+        ]
+      },
+      {
+        title: "Day 3：订单、交期和库存",
+        focus: "目标：能描述供应链基础问题，如交货周期、库存水平、供应商确认和生产计划。",
+        tag: "供应链词块",
+        sentences: [
+          {
+            text: "The lead time is longer than expected, so we need to adjust the production plan.",
+            translation: "交货周期比预期更长，所以我们需要调整生产计划。",
+            pronunciation: "停顿：The lead time is longer than expected / so we need to adjust / the production plan. 重读：lead time, longer, expected, adjust。易错：lead time 里的 lead 读 leed，不读 led。",
+            words: [["lead time", "交货周期"], ["longer than expected", "比预期更长"], ["adjust", "调整"]],
+            explain: "这是因果句。前半句说明情况，so 后面说明行动。than expected 是省略结构，意思是“比预期的更长”。"
+          },
+          {
+            text: "We are checking the inventory level and confirming the delivery schedule with the supplier.",
+            translation: "我们正在检查库存水平，并和供应商确认交付计划。",
+            pronunciation: "停顿：We are checking the inventory level / and confirming the delivery schedule / with the supplier. 重读：checking, inventory, confirming, delivery schedule。易错：inventory 可读 IN-ven-tory。",
+            words: [["inventory level", "库存水平"], ["delivery schedule", "交付计划"], ["supplier", "供应商"]],
+            explain: "现在进行时 We are checking... and confirming... 表示事情正在推进，适合在会议中汇报当前状态。"
+          },
+          {
+            text: "The supplier has not confirmed the delivery date yet.",
+            translation: "供应商还没有确认交期。",
+            pronunciation: "停顿：The supplier has not confirmed / the delivery date yet. 重读：supplier, confirmed, delivery date, yet。易错：confirmed 末尾 d 要轻轻带出。",
+            words: [["confirmed", "已确认"], ["delivery date", "交付日期，交期"], ["yet", "还，用于否定句或疑问句结尾"]],
+            explain: "has not confirmed 是现在完成时，强调到现在为止仍未完成。yet 放句尾，突出“还没有”。"
+          },
+          {
+            text: "This material is critical for our production schedule.",
+            translation: "这个物料对我们的生产计划非常关键。",
+            pronunciation: "停顿：This material is critical / for our production schedule. 重读：material, critical, production schedule。易错：schedule 美式常读 SKE-jool。",
+            words: [["material", "物料，材料"], ["critical", "关键的，十分重要的"], ["production schedule", "生产计划"]],
+            explain: "be critical for 表示“对……很关键”。这句适合催供应商或解释为什么要优先处理。"
+          }
+        ]
+      },
+      {
+        title: "Day 4：会议汇报和跨部门协调",
+        focus: "目标：能在会议中汇报状态、提出风险、争取支持并总结行动项。",
+        tag: "会议沟通",
+        sentences: [
+          {
+            text: "Let me give a quick update on the current status.",
+            translation: "我先快速汇报一下当前状态。",
+            pronunciation: "停顿：Let me give a quick update / on the current status. 重读：quick update, current status。易错：status 美式第一个音节更重。",
+            words: [["quick update", "快速更新，简短汇报"], ["current", "当前的"], ["status", "状态，进展"]],
+            explain: "Let me give... 是会议开场常用句。on the current status 说明汇报主题。"
+          },
+          {
+            text: "The main risk is the delayed shipment from our supplier.",
+            translation: "主要风险是供应商发货延迟。",
+            pronunciation: "停顿：The main risk is / the delayed shipment / from our supplier. 重读：main risk, delayed shipment, supplier。易错：shipment 结尾 ment 不要读太重。",
+            words: [["main risk", "主要风险"], ["delayed shipment", "延迟发货"], ["supplier", "供应商"]],
+            explain: "The main risk is... 用来直接提出风险。delayed shipment 是名词短语，delayed 修饰 shipment。"
+          },
+          {
+            text: "We need support from the production team to prioritize this order.",
+            translation: "我们需要生产团队支持，优先处理这个订单。",
+            pronunciation: "停顿：We need support / from the production team / to prioritize this order. 重读：support, production team, prioritize, order。易错：prioritize 重音在 OR。",
+            words: [["support", "支持"], ["production team", "生产团队"], ["prioritize", "优先处理"]],
+            explain: "主干是 We need support。from the production team 说明支持来源，to prioritize this order 说明目的。"
+          },
+          {
+            text: "Let us summarize the action items before we close the meeting.",
+            translation: "在结束会议前，我们总结一下行动项。",
+            pronunciation: "停顿：Let us summarize the action items / before we close the meeting. 重读：summarize, action items, close。易错：summarize 第一个音节 sum 要读清楚。",
+            words: [["summarize", "总结"], ["action items", "行动项，待办事项"], ["close the meeting", "结束会议"]],
+            explain: "before 引导时间状语从句。主句是 Let us summarize the action items，适合会议结尾。"
+          }
+        ]
+      },
+      {
+        title: "Day 5：问题解决和质量风险",
+        focus: "目标：能说明当前问题、根本原因、影响和行动方案。",
+        tag: "问题解决",
+        sentences: [
+          {
+            text: "The current issue is a material shortage for one key component.",
+            translation: "当前问题是一个关键零部件物料短缺。",
+            pronunciation: "停顿：The current issue is / a material shortage / for one key component. 重读：current issue, material shortage, key component。易错：shortage 不是 short-age 分开读。",
+            words: [["current issue", "当前问题"], ["material shortage", "物料短缺"], ["key component", "关键零部件"]],
+            explain: "The current issue is... 用来直接点题。for one key component 说明短缺涉及的对象。"
+          },
+          {
+            text: "This may affect our delivery schedule for two customer orders.",
+            translation: "这可能会影响两个客户订单的交付计划。",
+            pronunciation: "停顿：This may affect / our delivery schedule / for two customer orders. 重读：affect, delivery schedule, customer orders。易错：affect 是动词，重音在第二部分。",
+            words: [["may affect", "可能影响"], ["delivery schedule", "交付计划"], ["customer orders", "客户订单"]],
+            explain: "may 表示可能性，比 will 更稳妥。for two customer orders 说明影响范围，适合风险汇报。"
+          },
+          {
+            text: "My action plan is to check alternative stock, confirm the earliest delivery date, and update the production plan.",
+            translation: "我的行动方案是检查替代库存、确认最早交期，并更新生产计划。",
+            pronunciation: "停顿：My action plan is / to check alternative stock / confirm the earliest delivery date / and update the production plan. 重读：action plan, alternative stock, earliest delivery date, update。易错：alternative 重音在 TER。",
+            words: [["action plan", "行动方案"], ["alternative stock", "替代库存"], ["earliest delivery date", "最早交期"]],
+            explain: "长句主干是 My action plan is to...，后面并列三个动作：check、confirm、update。练习时在每个动作前停顿。"
+          },
+          {
+            text: "We found several defects during incoming inspection, so we need the supplier to investigate the root cause.",
+            translation: "我们在来料检验中发现了几个缺陷，所以需要供应商调查根本原因。",
+            pronunciation: "停顿：We found several defects / during incoming inspection / so we need the supplier / to investigate the root cause. 重读：defects, incoming inspection, investigate, root cause。易错：defect 作名词时第一个音节更重。",
+            words: [["defects", "缺陷"], ["incoming inspection", "来料检验"], ["root cause", "根本原因"]],
+            explain: "前半句讲发现的问题，so 后面讲要求。need somebody to do something 表示“需要某人做某事”。"
+          }
+        ]
+      },
+      {
+        title: "Day 6：外企面试和岗位匹配",
+        focus: "目标：能回答 Why this role，并说明自己和供应链岗位的匹配度。",
+        tag: "面试表达",
+        sentences: [
+          {
+            text: "I am familiar with order follow-up, supplier communication, production planning, and inventory tracking.",
+            translation: "我熟悉订单跟进、供应商沟通、生产计划和库存追踪。",
+            pronunciation: "停顿：I am familiar with / order follow-up / supplier communication / production planning / and inventory tracking. 重读：familiar, follow-up, communication, planning, tracking。易错：familiar 重音在 mil。",
+            words: [["be familiar with", "熟悉"], ["order follow-up", "订单跟进"], ["inventory tracking", "库存追踪"]],
+            explain: "be familiar with 后面可以接多个名词短语。面试中这句适合快速展示岗位相关经验。"
+          },
+          {
+            text: "I am interested in this role because it combines communication, problem-solving, and operational coordination.",
+            translation: "我对这个岗位感兴趣，因为它结合了沟通、问题解决和运营协调。",
+            pronunciation: "停顿：I am interested in this role / because it combines communication / problem-solving / and operational coordination. 重读：role, combines, communication, problem-solving, coordination。易错：coordination 重音在 na 前后的位置，要跟读朗读按钮。",
+            words: [["role", "岗位，角色"], ["combine", "结合"], ["operational coordination", "运营协调"]],
+            explain: "because 引导原因从句。it 指代 this role，combines 后面接三个并列能力。"
+          },
+          {
+            text: "When I handle urgent tasks, I first clarify the priority and then communicate the timeline with all related teams.",
+            translation: "当我处理紧急任务时，我会先确认优先级，然后和所有相关团队沟通时间线。",
+            pronunciation: "停顿：When I handle urgent tasks / I first clarify the priority / and then communicate the timeline / with all related teams. 重读：urgent tasks, clarify, priority, timeline, related teams。易错：priority 重音在 OR。",
+            words: [["urgent tasks", "紧急任务"], ["clarify the priority", "确认优先级"], ["timeline", "时间线，时间安排"]],
+            explain: "When 引导时间从句，主句用 first 和 then 展示处理步骤。适合回答如何处理紧急任务。"
+          },
+          {
+            text: "I believe this position is a good match for my communication skills and my interest in supply chain operations.",
+            translation: "我认为这个岗位很适合我的沟通能力以及我对供应链运营的兴趣。",
+            pronunciation: "停顿：I believe this position is a good match / for my communication skills / and my interest in supply chain operations. 重读：position, good match, communication skills, interest, operations。易错：position 的 si 发轻音，不要读成中文“西”。",
+            words: [["position", "职位，岗位"], ["a good match for", "很适合……"], ["communication skills", "沟通能力"]],
+            explain: "I believe 后面接完整句表达观点。a good match for 用来说明岗位匹配度，for 后面接两个并列名词短语。"
+          }
+        ]
+      }
+    ];
+
+    const dayTabs = document.querySelector("#dayTabs");
+    const cards = document.querySelector("#cards");
+    const dayTitle = document.querySelector("#dayTitle");
+    const dayFocus = document.querySelector("#dayFocus");
+    const previousDay = document.querySelector("#previousDay");
+    const nextDay = document.querySelector("#nextDay");
+    let currentDayIndex = 0;
+
+    function getEnglishVoice() {
+      const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+      return voices.find((voice) => voice.lang === "en-US") || voices.find((voice) => voice.lang.startsWith("en"));
+    }
+
+    function speak(text, rate) {
+      if (!window.speechSynthesis) {
+        alert("当前浏览器不支持朗读功能。");
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      const voice = getEnglishVoice();
+      utterance.lang = voice ? voice.lang : "en-US";
+      utterance.voice = voice || null;
+      utterance.rate = rate;
+      utterance.pitch = 1;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function renderTabs() {
+      dayTabs.innerHTML = days.map((day, index) => `
+        <button class="day-tab${index === currentDayIndex ? " is-active" : ""}" data-day="${index}">${day.title.split("：")[0]}</button>
+      `).join("");
+    }
+
+    function renderDay(index) {
+      currentDayIndex = index;
+      const currentDay = days[currentDayIndex];
+      dayTitle.textContent = currentDay.title;
+      dayFocus.textContent = currentDay.focus;
+      previousDay.disabled = currentDayIndex === 0;
+      nextDay.disabled = currentDayIndex === days.length - 1;
+      cards.innerHTML = currentDay.sentences.map((item, sentenceIndex) => `
+        <article class="card">
+          <div class="meta">
+            <span>第 ${sentenceIndex + 1} 句</span>
+            <span class="tag">${currentDay.tag}</span>
+          </div>
+          <p class="sentence">${item.text}</p>
+          <div class="controls">
+            <button class="speak" data-sentence="${sentenceIndex}" data-rate="0.92">正常朗读</button>
+            <button class="speak secondary" data-sentence="${sentenceIndex}" data-rate="0.68">慢速朗读</button>
+          </div>
+          <div class="block">
+            <h3>读音提示</h3>
+            <p class="pronunciation">${item.pronunciation}</p>
+          </div>
+          <div class="block">
+            <h3>句子翻译</h3>
+            <p class="translation">${item.translation}</p>
+          </div>
+          <div class="block">
+            <h3>重点单词和词块</h3>
+            <ul class="words">
+              ${item.words.map((word) => `<li><strong>${word[0]}</strong><span>${word[1]}</span></li>`).join("")}
+            </ul>
+          </div>
+          <div class="block">
+            <h3>长难句和结构解释</h3>
+            <p class="explain">${item.explain}</p>
+          </div>
+        </article>
+      `).join("");
+      renderTabs();
+    }
+
+    dayTabs.addEventListener("click", (event) => {
+      const button = event.target.closest(".day-tab");
+      if (!button) return;
+      renderDay(Number(button.dataset.day));
+    });
+
+    cards.addEventListener("click", (event) => {
+      const button = event.target.closest(".speak");
+      if (!button) return;
+      const sentence = days[currentDayIndex].sentences[Number(button.dataset.sentence)].text;
+      speak(sentence, Number(button.dataset.rate));
+    });
+
+    previousDay.addEventListener("click", () => {
+      if (currentDayIndex > 0) renderDay(currentDayIndex - 1);
+    });
+
+    nextDay.addEventListener("click", () => {
+      if (currentDayIndex < days.length - 1) renderDay(currentDayIndex + 1);
+    });
+
+    if (window.speechSynthesis) {
+      window.speechSynthesis.onvoiceschanged = getEnglishVoice;
+    }
+
+    renderDay(0);
+  </script>
+</body>
+</html>
