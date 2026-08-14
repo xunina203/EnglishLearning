@@ -3,118 +3,135 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>每日商务英语口语练习</title>
+  <title>30 天商务英语场景对话</title>
   <style>
     :root {
       --ink: #17211d;
-      --muted: #617069;
-      --paper: #f6f0e5;
+      --muted: #607068;
+      --paper: #f5efe3;
       --panel: #fffaf0;
-      --green: #426f5c;
-      --green-soft: #dceee5;
-      --orange: #c85d3d;
-      --yellow: #d8a63c;
+      --green: #356853;
+      --green-soft: #dcece3;
+      --orange: #bd573b;
+      --gold: #d3a13b;
       --line: rgba(23, 33, 29, 0.15);
-      --shadow: 0 18px 48px rgba(23, 33, 29, 0.12);
+      --shadow: 0 18px 48px rgba(23, 33, 29, 0.1);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
       color: var(--ink);
       font-family: "Avenir Next", "PingFang SC", "Hiragino Sans GB", sans-serif;
       background:
-        linear-gradient(120deg, rgba(220, 238, 229, 0.84), transparent 34%),
-        linear-gradient(250deg, rgba(216, 166, 60, 0.18), transparent 38%),
-        repeating-linear-gradient(90deg, rgba(23, 33, 29, 0.036) 0 1px, transparent 1px 68px),
+        linear-gradient(120deg, rgba(220, 236, 227, 0.86), transparent 34%),
+        linear-gradient(250deg, rgba(211, 161, 59, 0.17), transparent 38%),
+        repeating-linear-gradient(90deg, rgba(23, 33, 29, 0.032) 0 1px, transparent 1px 68px),
         var(--paper);
     }
 
-    button {
-      font: inherit;
-    }
+    button { font: inherit; }
 
     .shell {
-      width: min(1220px, calc(100% - 36px));
+      width: min(1120px, calc(100% - 36px));
       margin: 0 auto;
-      padding: 42px 0 64px;
+      padding: 40px 0 64px;
     }
 
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
-      gap: 28px;
-      align-items: stretch;
-      margin-bottom: 24px;
-      border-bottom: 1px solid var(--line);
+      grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.7fr);
+      gap: 26px;
       padding-bottom: 30px;
+      border-bottom: 1px solid var(--line);
     }
 
     .eyebrow {
       margin: 0 0 12px;
       color: var(--green);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
     }
 
-    h1,
-    h2 {
-      font-family: "Georgia", "Songti SC", serif;
-      letter-spacing: 0;
-    }
+    h1, h2 { font-family: "Georgia", "Songti SC", serif; }
 
     h1 {
+      max-width: 760px;
       margin: 0;
-      max-width: 800px;
-      font-size: clamp(2.35rem, 6vw, 5.2rem);
-      line-height: 0.98;
+      font-size: clamp(2.4rem, 6vw, 5rem);
+      line-height: 1;
     }
 
     .lead {
       max-width: 760px;
       margin: 18px 0 0;
       color: var(--muted);
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       line-height: 1.82;
     }
 
     .hero-panel {
       display: grid;
       align-content: end;
-      min-height: 300px;
+      min-height: 290px;
       padding: 26px;
       color: #fffdf7;
       background:
-        linear-gradient(150deg, rgba(66, 111, 92, 0.94), rgba(23, 33, 29, 0.76)),
-        url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80") center / cover;
+        radial-gradient(circle at 82% 14%, rgba(211, 161, 59, 0.75) 0 9%, transparent 9.4%),
+        linear-gradient(145deg, #4f826d, #17211d);
       box-shadow: var(--shadow);
     }
 
     .hero-panel strong {
       display: block;
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
-      line-height: 1;
+      font-family: "Georgia", serif;
+      font-size: clamp(2.5rem, 6vw, 4.6rem);
+      line-height: 0.95;
     }
 
     .hero-panel span {
       display: block;
-      margin-top: 12px;
-      color: rgba(255, 253, 247, 0.84);
+      margin-top: 14px;
+      color: rgba(255, 253, 247, 0.82);
       line-height: 1.7;
     }
 
-    .notice {
-      margin: 0 0 18px;
-      padding: 14px 16px;
-      border: 1px solid rgba(66, 111, 92, 0.25);
-      background: rgba(220, 238, 229, 0.75);
+    .intro {
+      margin: 22px 0 16px;
+      padding: 17px 19px;
+      border-left: 4px solid var(--green);
+      background: rgba(220, 236, 227, 0.72);
+      color: #2b5947;
+      line-height: 1.75;
+    }
+
+    .week-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+
+    .filter-button, .day-tab, .nav-button {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-button {
+      padding: 0 15px;
       color: var(--green);
-      line-height: 1.65;
+      background: rgba(255, 250, 240, 0.82);
+    }
+
+    .filter-button.is-active {
+      color: #fffdf7;
+      border-color: var(--green);
+      background: var(--green);
     }
 
     .day-tabs {
@@ -122,36 +139,25 @@
       top: 0;
       z-index: 3;
       display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      align-items: center;
-      margin-bottom: 24px;
-      padding: 14px 0;
-      background: rgba(246, 240, 229, 0.93);
+      gap: 8px;
+      overflow-x: auto;
+      padding: 12px 0 15px;
+      background: rgba(245, 239, 227, 0.94);
       border-bottom: 1px solid rgba(23, 33, 29, 0.08);
       backdrop-filter: blur(14px);
-    }
-
-    .day-tab,
-    .nav-button,
-    .speak {
-      min-height: 38px;
-      border-radius: 999px;
-      cursor: pointer;
+      scrollbar-width: thin;
     }
 
     .day-tab {
-      padding: 0 14px;
-      border: 1px solid var(--line);
+      flex: 0 0 auto;
+      min-width: 47px;
+      padding: 0 12px;
       color: var(--ink);
-      background: rgba(255, 250, 240, 0.82);
-      transition: transform 150ms ease, background 150ms ease, border-color 150ms ease;
+      background: rgba(255, 250, 240, 0.9);
     }
 
-    .day-tab:hover,
-    .day-tab.is-active {
-      transform: translateY(-1px);
-      border-color: rgba(66, 111, 92, 0.5);
+    .day-tab:hover, .day-tab.is-active {
+      border-color: rgba(53, 104, 83, 0.55);
       background: var(--green-soft);
     }
 
@@ -160,12 +166,12 @@
       grid-template-columns: minmax(0, 1fr) auto;
       gap: 18px;
       align-items: end;
-      margin: 28px 0 18px;
+      margin: 30px 0 18px;
     }
 
     h2 {
       margin: 0;
-      font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
       line-height: 1.1;
     }
 
@@ -175,180 +181,136 @@
       line-height: 1.7;
     }
 
-    .day-nav {
-      display: flex;
-      gap: 10px;
-      align-items: center;
-    }
+    .day-nav { display: flex; gap: 9px; }
 
     .nav-button {
       padding: 0 14px;
-      border: 1px solid rgba(66, 111, 92, 0.35);
       color: var(--green);
       background: transparent;
     }
 
-    .nav-button:disabled {
-      opacity: 0.42;
-      cursor: not-allowed;
+    .nav-button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(250px, 0.75fr);
+      gap: 18px;
+      align-items: start;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .card {
-      display: grid;
-      gap: 18px;
-      padding: 22px;
+    .dialogue, .study-card {
       border: 1px solid var(--line);
-      background: rgba(255, 250, 240, 0.88);
-      box-shadow: 0 14px 38px rgba(23, 33, 29, 0.08);
+      background: rgba(255, 250, 240, 0.9);
+      box-shadow: 0 14px 38px rgba(23, 33, 29, 0.07);
     }
 
-    .card:nth-child(2n) {
-      background: rgba(238, 247, 241, 0.9);
-    }
-
-    .meta {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      align-items: center;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .tag {
-      padding: 4px 9px;
-      border-radius: 999px;
-      color: #fffaf0;
-      background: var(--green);
-      font-size: 0.78rem;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .sentence {
-      margin: 0;
-      font-family: "Georgia", "Times New Roman", serif;
-      font-size: 1.38rem;
-      line-height: 1.42;
-    }
-
-    .controls {
+    .roles {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px 22px;
+      padding: 17px 20px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
     }
 
-    .speak {
-      padding: 0 14px;
-      border: 1px solid rgba(66, 111, 92, 0.4);
+    .roles strong { color: var(--ink); }
+
+    .dialogue-lines { display: grid; }
+
+    .line {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 13px;
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(23, 33, 29, 0.08);
+    }
+
+    .line:last-child { border-bottom: 0; }
+
+    .speaker {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
       color: #fffdf7;
       background: var(--green);
+      font-weight: 800;
     }
 
-    .speak.secondary {
-      color: var(--ink);
-      background: transparent;
-    }
+    .line:nth-child(even) .speaker { color: var(--ink); background: #e5c26f; }
 
-    .block {
-      display: grid;
-      gap: 8px;
-    }
-
-    h3 {
+    .english {
       margin: 0;
+      font-family: "Georgia", "Times New Roman", serif;
+      font-size: 1.12rem;
+      line-height: 1.58;
+    }
+
+    .chinese {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+      line-height: 1.65;
+    }
+
+    .sidebar { display: grid; gap: 18px; }
+
+    .study-card { padding: 20px; }
+
+    .study-card h3 {
+      margin: 0 0 13px;
       color: var(--green);
-      font-size: 0.92rem;
-      letter-spacing: 0.02em;
+      font-size: 0.95rem;
     }
 
-    .translation,
-    .explain,
-    .pronunciation {
-      margin: 0;
+    .phrases { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+
+    .phrases li {
+      padding-top: 11px;
+      border-top: 1px solid rgba(23, 33, 29, 0.09);
+    }
+
+    .phrases li:first-child { padding-top: 0; border-top: 0; }
+
+    .phrases strong { display: block; line-height: 1.45; }
+
+    .phrases span, .practice {
+      display: block;
+      margin-top: 4px;
       color: var(--muted);
-      font-size: 0.98rem;
-      line-height: 1.76;
+      line-height: 1.65;
     }
 
-    .pronunciation strong {
-      color: var(--orange);
+    .result {
+      padding: 17px 20px;
+      color: #fffdf7;
+      background: var(--green);
+      line-height: 1.7;
     }
 
-    .words {
-      display: grid;
-      gap: 7px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
+    .result strong { color: #f0cb70; }
 
-    .words li {
-      display: grid;
-      grid-template-columns: minmax(118px, 0.75fr) minmax(0, 1.25fr);
-      gap: 10px;
-      padding-top: 7px;
-      border-top: 1px solid rgba(23, 33, 29, 0.08);
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .words strong {
-      color: var(--ink);
-    }
-
-    .routine {
-      margin-top: 32px;
-      padding: 24px;
+    .month-tip {
+      margin-top: 28px;
+      padding: 23px;
       border: 1px solid var(--line);
-      background: rgba(255, 250, 240, 0.84);
+      background: rgba(255, 250, 240, 0.78);
     }
 
-    .routine p {
-      margin: 10px 0 0;
-      color: var(--muted);
-      line-height: 1.78;
+    .month-tip p { margin: 9px 0 0; color: var(--muted); line-height: 1.75; }
+
+    @media (max-width: 860px) {
+      .hero, .day-header, .content-grid { grid-template-columns: 1fr; }
+      .hero-panel { min-height: 220px; }
     }
 
-    @media (max-width: 920px) {
-      .hero,
-      .grid,
-      .day-header {
-        grid-template-columns: 1fr;
-      }
-
-      .day-nav {
-        justify-content: start;
-      }
-    }
-
-    @media (max-width: 620px) {
-      .shell {
-        width: min(100% - 24px, 560px);
-        padding-top: 26px;
-      }
-
-      .day-tabs {
-        position: static;
-      }
-
-      .hero-panel {
-        min-height: 230px;
-      }
-
-      .sentence {
-        font-size: 1.22rem;
-      }
-
-      .words li {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 24px, 520px); padding-top: 25px; }
+      .day-tabs { position: static; }
+      .line { grid-template-columns: 34px minmax(0, 1fr); padding: 16px 14px; }
+      .speaker { width: 32px; height: 32px; }
+      .english { font-size: 1.03rem; }
     }
   </style>
 </head>
@@ -356,19 +318,27 @@
   <main class="shell">
     <header class="hero">
       <div>
-        <p class="eyebrow">Daily Business English</p>
-        <h1>每日商务英语口语练习</h1>
-        <p class="lead">按学习规划拆成 6 天分页，每天 4 句。每句包含浏览器朗读、停顿切分、重读提示、句子翻译、重点词义和长难句解释。</p>
+        <p class="eyebrow">30-Day Business English</p>
+        <h1>30 天商务英语场景对话</h1>
+        <p class="lead">每天一篇同事之间真的会说的英语。从打招呼、请人帮忙、找文件和约时间，到项目进度、交期和客户沟通。每篇都保留自然接话、确认和收尾，可以直接换成自己的信息。</p>
       </div>
-      <div class="hero-panel" aria-label="制造业办公与生产协作图片">
-        <strong>6 Days</strong>
-        <span>从自我介绍到交期、库存、会议、问题解决和面试表达，每天练完一页。</span>
+      <div class="hero-panel" aria-label="30 天学习计划">
+        <strong>30<br>Days</strong>
+        <span>每天 20-30 分钟<br>每次解决一个真实沟通任务</span>
       </div>
     </header>
 
-    <p class="notice">读音说明：上一版整句 IPA 容易出现误差，这一版以浏览器美式朗读为准；文字部分只保留停顿、重读和易错音提示。练习时先听“正常朗读”，再听“慢速朗读”，最后自己录音复盘。</p>
+    <p class="intro">大家好，我是你们的学长 Daniel。接下来 30 天，我们就练办公室里每天都可能碰到的对话。你会听到 “Got a minute?”、“What's up?”、“Sounds good.” 这种真实接话，而不是一上来就说很长的正式句子。先看懂双方怎么把话接下去，再换成自己的同事、时间和任务说一遍。</p>
 
-    <nav class="day-tabs" id="dayTabs" aria-label="每日分页"></nav>
+    <div class="week-filter" id="weekFilter" aria-label="按阶段选择">
+      <button class="filter-button is-active" data-start="0" data-end="29">全部 30 天</button>
+      <button class="filter-button" data-start="0" data-end="6">办公室日常</button>
+      <button class="filter-button" data-start="7" data-end="13">项目协作</button>
+      <button class="filter-button" data-start="14" data-end="20">日常与运营</button>
+      <button class="filter-button" data-start="21" data-end="29">办公室综合</button>
+    </div>
+
+    <nav class="day-tabs" id="dayTabs" aria-label="30 天分页"></nav>
 
     <section class="day-header" aria-live="polite">
       <div>
@@ -381,328 +351,733 @@
       </div>
     </section>
 
-    <section class="grid" id="cards" aria-label="每日句子卡片"></section>
+    <section class="content-grid">
+      <article class="dialogue">
+        <div class="roles" id="roles"></div>
+        <div class="dialogue-lines" id="dialogueLines"></div>
+        <div class="result" id="result"></div>
+      </article>
 
-    <section class="routine">
-      <h2>每天怎么练</h2>
-      <p>第一遍只听，不看中文；第二遍跟读，注意停顿和重读；第三遍遮住翻译自己说。最后把句子里的 supplier、order、delivery date、production plan 换成你的真实工作或求职经历。</p>
+      <aside class="sidebar">
+        <section class="study-card">
+          <h3>今天记住这 3 个口语表达</h3>
+          <ul class="phrases" id="phrases"></ul>
+        </section>
+        <section class="study-card">
+          <h3>替换练习</h3>
+          <p class="practice" id="practice"></p>
+        </section>
+      </aside>
+    </section>
+
+    <section class="month-tip">
+      <h2>每天怎么完成</h2>
+      <p>先注意双方怎么开口、接话和收尾，再对照中文；分别扮演 A、B 两个角色；最后替换对话里的时间、人物、项目或数字。不用逐字背稿，能用自己的话完成 2 分钟左右的同类对话，就可以进入下一天。</p>
     </section>
   </main>
 
   <script>
     const days = [
       {
-        title: "Day 1：自我介绍和求职目标",
-        focus: "目标：能说清楚自己想进外企制造业供应链方向，并表达职业发展意愿。",
-        tag: "基础表达",
-        sentences: [
-          {
-            text: "I am interested in supply chain and manufacturing operations.",
-            translation: "我对供应链和制造业运营感兴趣。",
-            pronunciation: "停顿：I am interested / in supply chain / and manufacturing operations. 重读：interested, supply chain, operations。易错：interested 常读成三段，manufacturing 不要漏掉中间的 fac。",
-            words: [["interested in", "对……感兴趣"], ["supply chain", "供应链"], ["manufacturing operations", "制造业运营"]],
-            explain: "主干是 I am interested in...，后面接两个并列方向：supply chain 和 manufacturing operations。面试开头可直接使用。"
-          },
-          {
-            text: "I would like to develop my career in a foreign manufacturing company.",
-            translation: "我想在一家外资制造业公司发展我的职业。",
-            pronunciation: "停顿：I would like to develop my career / in a foreign manufacturing company. 重读：develop, career, foreign, manufacturing。易错：would like to 连读时像 would-like-tə。",
-            words: [["would like to", "想要，语气比 want 更礼貌"], ["develop my career", "发展职业生涯"], ["foreign manufacturing company", "外资制造业公司"]],
-            explain: "I would like to do 用来表达职业目标，比 I want to 更正式。in 后面说明你希望进入的行业和公司类型。"
-          },
-          {
-            text: "I am good at communication, follow-up, and problem-solving.",
-            translation: "我擅长沟通、跟进和解决问题。",
-            pronunciation: "停顿：I am good at communication / follow-up / and problem-solving. 重读：communication, follow-up, problem-solving。易错：communication 重音在 ca 后面的 ni 音节上。",
-            words: [["be good at", "擅长"], ["follow-up", "跟进"], ["problem-solving", "解决问题"]],
-            explain: "be good at 后面接名词或动名词。这里用三个并列能力，适合面试中简洁展示个人优势。"
-          },
-          {
-            text: "My main responsibility is to coordinate tasks and follow up on progress.",
-            translation: "我的主要职责是协调任务并跟进进度。",
-            pronunciation: "停顿：My main responsibility is / to coordinate tasks / and follow up on progress. 重读：responsibility, coordinate, follow up, progress。易错：coordinate 可以读成 co-OR-di-nate，重音靠前。",
-            words: [["main responsibility", "主要职责"], ["coordinate", "协调"], ["follow up on progress", "跟进进度"]],
-            explain: "句子结构是 My main responsibility is to do...，to 后面并列两个动作 coordinate 和 follow up。"
-          }
-        ]
+        title: "Day 1：预订会议室",
+        focus: "场景目标：说明会议时间、参会人数和设备需求，并拿到预订确认。",
+        roles: ["A：Mia（项目协调员）", "B：Leo（行政专员）"],
+        lines: [
+          ["A", "Hey Leo, got a minute?", "嘿，Leo，有空说两句吗？"],
+          ["B", "Sure. What's up?", "有啊，什么事？"],
+          ["A", "I need to book a room for our project kickoff.", "我需要为项目启动会订一间会议室。"],
+          ["B", "Sure. What time do you need it, and for how many people?", "好的。你需要什么时间，多少人参加？"],
+          ["A", "Next Tuesday from 10 to 11:30 a.m. There will be eight of us.", "下周二上午 10 点到 11 点半，一共八个人。"],
+          ["B", "Room 3B is available. Do you need any equipment?", "3B 会议室有空。你需要什么设备吗？"],
+          ["A", "Yes, we'll need a screen for the presentation and a whiteboard.", "需要，我们要用屏幕做演示，还要一块白板。"],
+          ["B", "No problem. I'll reserve the room and check the equipment today.", "没问题。我今天会预订会议室并检查设备。"],
+          ["A", "Great. Could you send me the booking confirmation afterward?", "太好了。之后可以把预订确认发给我吗？"],
+          ["B", "Of course. You'll receive it before noon.", "当然。你会在中午前收到。"],
+          ["A", "Perfect. Thanks for sorting that out.", "太好了，谢谢你帮我搞定。"]
+        ],
+        phrases: [["Got a minute?", "有空说两句吗？"], ["What time do you need it?", "你需要什么时间？"], ["Thanks for sorting that out.", "谢谢你帮我搞定。"]],
+        practice: "把 Tuesday、10 a.m.、eight people、screen 换成你自己的会议安排。",
+        result: "会议室 <strong>3B</strong> 已确定，Leo 会在 <strong>中午前</strong> 发送确认。"
       },
       {
-        title: "Day 2：日常办公和确认信息",
-        focus: "目标：能礼貌确认信息、说明下一步，并在不确定时自然回应。",
-        tag: "基础沟通",
-        sentences: [
-          {
-            text: "Let me double-check the details and get back to you by the end of today.",
-            translation: "让我再确认一下细节，并在今天结束前回复你。",
-            pronunciation: "停顿：Let me double-check the details / and get back to you / by the end of today. 重读：double-check, details, get back, today。易错：details 美式常读 DEE-tails。",
-            words: [["double-check", "再次确认"], ["details", "细节"], ["get back to you", "回复你"]],
-            explain: "Let me + 动词原形是很自然的商务表达。by the end of today 明确回复截止时间。"
-          },
-          {
-            text: "Could you please clarify the requirement before we move forward?",
-            translation: "在我们继续推进之前，能否请你说明一下需求？",
-            pronunciation: "停顿：Could you please clarify the requirement / before we move forward? 重读：clarify, requirement, move forward。易错：requirement 中间的 quire 发音要完整。",
-            words: [["clarify", "澄清，说明清楚"], ["requirement", "需求，要求"], ["move forward", "继续推进"]],
-            explain: "Could you please... 是礼貌请求。before 引导时间从句，表示先确认需求，再推进工作。"
-          },
-          {
-            text: "Could you share the updated information with me before tomorrow morning?",
-            translation: "你能在明早前把更新后的信息发给我吗？",
-            pronunciation: "停顿：Could you share the updated information / with me / before tomorrow morning? 重读：share, updated, information, tomorrow。易错：information 重音在 ma 前面的音节。",
-            words: [["updated information", "更新后的信息"], ["share with me", "分享给我"], ["before tomorrow morning", "明早前"]],
-            explain: "share something with somebody 是固定搭配。before tomorrow morning 给对方明确时间点。"
-          },
-          {
-            text: "From my understanding, the next step is to confirm the timeline with all related teams.",
-            translation: "根据我的理解，下一步是和所有相关团队确认时间线。",
-            pronunciation: "停顿：From my understanding / the next step is / to confirm the timeline / with all related teams. 重读：understanding, next step, confirm, timeline。易错：related 中间 la 要读清楚。",
-            words: [["from my understanding", "根据我的理解"], ["timeline", "时间线，时间安排"], ["related teams", "相关团队"]],
-            explain: "From my understanding 是会议里很实用的缓冲表达。主干是 the next step is to confirm...。"
-          }
-        ]
+        title: "Day 2：约会议时间",
+        focus: "场景目标：询问双方空档，协商时间并确认日历邀请。",
+        roles: ["A：Eric（产品经理）", "B：Nina（销售经理）"],
+        lines: [
+          ["A", "Hey Nina, how's your week looking?", "嘿，Nina，你这周时间怎么样？"],
+          ["B", "Pretty full, but I can probably move a few things around.", "挺满的，不过应该还能调整一下。"],
+          ["A", "I wanted to see if we could review the client proposal together.", "我想看看我们能不能一起审阅客户方案。"],
+          ["B", "Yes. I'm free Wednesday afternoon or Thursday morning.", "有。我周三下午或周四上午有空。"],
+          ["A", "Would 2 p.m. on Wednesday work for you?", "周三下午 2 点可以吗？"],
+          ["B", "I have another call at two. Could we make it 3:30?", "我两点还有一个电话会议。可以改到 3 点半吗？"],
+          ["A", "Three thirty works for me. Shall we set aside 45 minutes?", "3 点半我可以。我们预留 45 分钟怎么样？"],
+          ["B", "That should be enough. Please include the latest pricing sheet.", "应该够了。请把最新报价表也附上。"],
+          ["A", "Will do. I'll send a calendar invite in a few minutes.", "好的。我几分钟后发日历邀请。"],
+          ["B", "Perfect. I'll accept it once it comes through.", "很好。我收到后会接受邀请。"],
+          ["A", "Great. See you Wednesday, then.", "好，那周三见。"]
+        ],
+        phrases: [["How's your week looking?", "你这周时间怎么样？"], ["Could we make it 3:30?", "我们可以改到 3 点半吗？"], ["See you Wednesday, then.", "那周三见。"]],
+        practice: "用你下周的真实空档，重新协商一次 30-60 分钟的会议。",
+        result: "双方确定在 <strong>周三 3:30</strong> 开会 45 分钟，并在邀请中附上最新报价表。"
       },
       {
-        title: "Day 3：订单、交期和库存",
-        focus: "目标：能描述供应链基础问题，如交货周期、库存水平、供应商确认和生产计划。",
-        tag: "供应链词块",
-        sentences: [
-          {
-            text: "The lead time is longer than expected, so we need to adjust the production plan.",
-            translation: "交货周期比预期更长，所以我们需要调整生产计划。",
-            pronunciation: "停顿：The lead time is longer than expected / so we need to adjust / the production plan. 重读：lead time, longer, expected, adjust。易错：lead time 里的 lead 读 leed，不读 led。",
-            words: [["lead time", "交货周期"], ["longer than expected", "比预期更长"], ["adjust", "调整"]],
-            explain: "这是因果句。前半句说明情况，so 后面说明行动。than expected 是省略结构，意思是“比预期的更长”。"
-          },
-          {
-            text: "We are checking the inventory level and confirming the delivery schedule with the supplier.",
-            translation: "我们正在检查库存水平，并和供应商确认交付计划。",
-            pronunciation: "停顿：We are checking the inventory level / and confirming the delivery schedule / with the supplier. 重读：checking, inventory, confirming, delivery schedule。易错：inventory 可读 IN-ven-tory。",
-            words: [["inventory level", "库存水平"], ["delivery schedule", "交付计划"], ["supplier", "供应商"]],
-            explain: "现在进行时 We are checking... and confirming... 表示事情正在推进，适合在会议中汇报当前状态。"
-          },
-          {
-            text: "The supplier has not confirmed the delivery date yet.",
-            translation: "供应商还没有确认交期。",
-            pronunciation: "停顿：The supplier has not confirmed / the delivery date yet. 重读：supplier, confirmed, delivery date, yet。易错：confirmed 末尾 d 要轻轻带出。",
-            words: [["confirmed", "已确认"], ["delivery date", "交付日期，交期"], ["yet", "还，用于否定句或疑问句结尾"]],
-            explain: "has not confirmed 是现在完成时，强调到现在为止仍未完成。yet 放句尾，突出“还没有”。"
-          },
-          {
-            text: "This material is critical for our production schedule.",
-            translation: "这个物料对我们的生产计划非常关键。",
-            pronunciation: "停顿：This material is critical / for our production schedule. 重读：material, critical, production schedule。易错：schedule 美式常读 SKE-jool。",
-            words: [["material", "物料，材料"], ["critical", "关键的，十分重要的"], ["production schedule", "生产计划"]],
-            explain: "be critical for 表示“对……很关键”。这句适合催供应商或解释为什么要优先处理。"
-          }
-        ]
+        title: "Day 3：会议改期",
+        focus: "场景目标：简要解释冲突，礼貌提出新时间并确认参会人。",
+        roles: ["A：Sophie（采购主管）", "B：Mark（供应商经理）"],
+        lines: [
+          ["A", "Hey Mark, do you have a second?", "嘿，Mark，能说两句吗？"],
+          ["B", "Yeah, of course. Is everything okay?", "可以，当然。都还好吗？"],
+          ["A", "I'm afraid I need to move tomorrow's supplier review.", "恐怕我需要调整明天的供应商评审会。"],
+          ["B", "I see. Has something urgent come up?", "明白。是有紧急事情吗？"],
+          ["A", "Yes, our director has called an urgent budget meeting at the same time.", "是的，我们总监在同一时间安排了紧急预算会议。"],
+          ["B", "No worries. When would you like to move it to?", "没关系。你想改到什么时候？"],
+          ["A", "Would Friday at 10 a.m. be possible for your team?", "周五上午 10 点你们团队方便吗？"],
+          ["B", "Friday works, but our quality manager can only join after 10:30.", "周五可以，但我们的质量经理 10 点半以后才能参加。"],
+          ["A", "Then let's start at 10:30. I'll update the invitation now.", "那我们 10 点半开始。我现在更新邀请。"],
+          ["B", "Thanks for letting us know in advance.", "谢谢你提前通知我们。"],
+          ["A", "Thanks for being flexible. I appreciate it.", "谢谢你配合调整，真的很感谢。"]
+        ],
+        phrases: [["Do you have a second?", "能说两句吗？"], ["Has something urgent come up?", "是有紧急事情吗？"], ["Thanks for being flexible.", "谢谢你配合调整。"]],
+        practice: "设置一个时间冲突，并给出两个可替代的会议时间。",
+        result: "会议改到 <strong>周五 10:30</strong>，Sophie 负责立即更新邀请。"
       },
       {
-        title: "Day 4：会议汇报和跨部门协调",
-        focus: "目标：能在会议中汇报状态、提出风险、争取支持并总结行动项。",
-        tag: "会议沟通",
-        sentences: [
-          {
-            text: "Let me give a quick update on the current status.",
-            translation: "我先快速汇报一下当前状态。",
-            pronunciation: "停顿：Let me give a quick update / on the current status. 重读：quick update, current status。易错：status 美式第一个音节更重。",
-            words: [["quick update", "快速更新，简短汇报"], ["current", "当前的"], ["status", "状态，进展"]],
-            explain: "Let me give... 是会议开场常用句。on the current status 说明汇报主题。"
-          },
-          {
-            text: "The main risk is the delayed shipment from our supplier.",
-            translation: "主要风险是供应商发货延迟。",
-            pronunciation: "停顿：The main risk is / the delayed shipment / from our supplier. 重读：main risk, delayed shipment, supplier。易错：shipment 结尾 ment 不要读太重。",
-            words: [["main risk", "主要风险"], ["delayed shipment", "延迟发货"], ["supplier", "供应商"]],
-            explain: "The main risk is... 用来直接提出风险。delayed shipment 是名词短语，delayed 修饰 shipment。"
-          },
-          {
-            text: "We need support from the production team to prioritize this order.",
-            translation: "我们需要生产团队支持，优先处理这个订单。",
-            pronunciation: "停顿：We need support / from the production team / to prioritize this order. 重读：support, production team, prioritize, order。易错：prioritize 重音在 OR。",
-            words: [["support", "支持"], ["production team", "生产团队"], ["prioritize", "优先处理"]],
-            explain: "主干是 We need support。from the production team 说明支持来源，to prioritize this order 说明目的。"
-          },
-          {
-            text: "Let us summarize the action items before we close the meeting.",
-            translation: "在结束会议前，我们总结一下行动项。",
-            pronunciation: "停顿：Let us summarize the action items / before we close the meeting. 重读：summarize, action items, close。易错：summarize 第一个音节 sum 要读清楚。",
-            words: [["summarize", "总结"], ["action items", "行动项，待办事项"], ["close the meeting", "结束会议"]],
-            explain: "before 引导时间状语从句。主句是 Let us summarize the action items，适合会议结尾。"
-          }
-        ]
+        title: "Day 4：线上会议准备",
+        focus: "场景目标：确认会议链接、演示材料和设备测试，避免临场问题。",
+        roles: ["A：Daniel（主持人）", "B：Amy（同事）"],
+        lines: [
+          ["A", "Morning, Amy. How are we looking for this afternoon?", "早，Amy。今天下午的会准备得怎么样了？"],
+          ["B", "We're nearly there. I just have a couple of things to double-check.", "差不多了。我还有几件事要再确认一下。"],
+          ["A", "Are we all set for the online customer meeting?", "线上客户会议都准备好了吗？"],
+          ["B", "Almost. I've sent the meeting link, but the slides still need a final check.", "差不多了。会议链接已发，但幻灯片还需要最后检查。"],
+          ["A", "I'll review the slides before lunch. Have you tested screen sharing?", "我午饭前会检查幻灯片。你测试过屏幕共享了吗？"],
+          ["B", "Yes, it works. The audio in the large meeting room is a little unclear, though.", "测试过，可以用。不过大会议室的音频有点不清楚。"],
+          ["A", "Let's use the small room and join ten minutes early.", "那我们用小会议室，并提前十分钟进入。"],
+          ["B", "Good idea. Should I upload the proposal to the chat as a backup?", "好主意。我需要把方案上传到聊天区作为备用吗？"],
+          ["A", "Yes, please. Also keep a PDF copy ready.", "需要。也请准备一份 PDF 版本。"],
+          ["B", "Got it. Everything will be ready by 1:30.", "明白。所有内容会在 1 点半前准备好。"],
+          ["A", "Nice. Give me a shout if anything comes up.", "好。有任何情况就叫我。"]
+        ],
+        phrases: [["How are we looking?", "准备得怎么样了？"], ["Are we all set?", "都准备好了吗？"], ["Give me a shout if anything comes up.", "有任何情况就叫我。"]],
+        practice: "把 screen sharing、audio、PDF 换成你常用的线上会议工具和材料。",
+        result: "团队改用 <strong>小会议室</strong>，提前十分钟上线，并准备 PDF 备用材料。"
       },
       {
-        title: "Day 5：问题解决和质量风险",
-        focus: "目标：能说明当前问题、根本原因、影响和行动方案。",
-        tag: "问题解决",
-        sentences: [
-          {
-            text: "The current issue is a material shortage for one key component.",
-            translation: "当前问题是一个关键零部件物料短缺。",
-            pronunciation: "停顿：The current issue is / a material shortage / for one key component. 重读：current issue, material shortage, key component。易错：shortage 不是 short-age 分开读。",
-            words: [["current issue", "当前问题"], ["material shortage", "物料短缺"], ["key component", "关键零部件"]],
-            explain: "The current issue is... 用来直接点题。for one key component 说明短缺涉及的对象。"
-          },
-          {
-            text: "This may affect our delivery schedule for two customer orders.",
-            translation: "这可能会影响两个客户订单的交付计划。",
-            pronunciation: "停顿：This may affect / our delivery schedule / for two customer orders. 重读：affect, delivery schedule, customer orders。易错：affect 是动词，重音在第二部分。",
-            words: [["may affect", "可能影响"], ["delivery schedule", "交付计划"], ["customer orders", "客户订单"]],
-            explain: "may 表示可能性，比 will 更稳妥。for two customer orders 说明影响范围，适合风险汇报。"
-          },
-          {
-            text: "My action plan is to check alternative stock, confirm the earliest delivery date, and update the production plan.",
-            translation: "我的行动方案是检查替代库存、确认最早交期，并更新生产计划。",
-            pronunciation: "停顿：My action plan is / to check alternative stock / confirm the earliest delivery date / and update the production plan. 重读：action plan, alternative stock, earliest delivery date, update。易错：alternative 重音在 TER。",
-            words: [["action plan", "行动方案"], ["alternative stock", "替代库存"], ["earliest delivery date", "最早交期"]],
-            explain: "长句主干是 My action plan is to...，后面并列三个动作：check、confirm、update。练习时在每个动作前停顿。"
-          },
-          {
-            text: "We found several defects during incoming inspection, so we need the supplier to investigate the root cause.",
-            translation: "我们在来料检验中发现了几个缺陷，所以需要供应商调查根本原因。",
-            pronunciation: "停顿：We found several defects / during incoming inspection / so we need the supplier / to investigate the root cause. 重读：defects, incoming inspection, investigate, root cause。易错：defect 作名词时第一个音节更重。",
-            words: [["defects", "缺陷"], ["incoming inspection", "来料检验"], ["root cause", "根本原因"]],
-            explain: "前半句讲发现的问题，so 后面讲要求。need somebody to do something 表示“需要某人做某事”。"
-          }
-        ]
+        title: "Day 5：接待来访同事",
+        focus: "场景目标：欢迎访客、说明当天安排并提供必要帮助。",
+        roles: ["A：Lily（上海办公室）", "B：James（新加坡办公室）"],
+        lines: [
+          ["A", "James? Welcome to our Shanghai office. I'm Lily from Operations.", "是 James 吗？欢迎来到上海办公室。我是运营部的 Lily。"],
+          ["B", "Nice to meet you, Lily. Thanks for meeting me in the lobby.", "很高兴认识你，Lily。谢谢你来大厅接我。"],
+          ["A", "My pleasure. How was your flight?", "不客气。航班还顺利吗？"],
+          ["B", "It was smooth, and I arrived earlier than expected.", "很顺利，而且我比预计更早到。"],
+          ["A", "Great. I'll show you your desk first, then we have a team lunch at noon.", "太好了。我先带你去工位，然后中午有团队午餐。"],
+          ["B", "Sounds good. Is the project briefing still at two?", "听起来不错。项目介绍还是两点吗？"],
+          ["A", "Yes, in Meeting Room 5. Let me know if you need anything before then.", "是的，在 5 号会议室。在那之前需要什么可以告诉我。"],
+          ["B", "Thank you. I just need the Wi-Fi details when we get upstairs.", "谢谢。上楼后我只需要无线网络信息。"],
+          ["A", "Sure thing. Let's head up, and I'll help you get connected.", "没问题。我们上楼吧，我帮你连上网络。"],
+          ["B", "Sounds good. Lead the way.", "好啊，你带路吧。"]
+        ],
+        phrases: [["My pleasure.", "不客气。"], ["Let me know if you need anything.", "需要什么就告诉我。"], ["Lead the way.", "你带路吧。"]],
+        practice: "假设一位海外同事第一次来访，介绍工位、午餐和下午会议安排。",
+        result: "Lily 会带 James 去工位、提供 <strong>Wi-Fi</strong>，并在下午两点参加项目介绍。"
       },
       {
-        title: "Day 6：外企面试和岗位匹配",
-        focus: "目标：能回答 Why this role，并说明自己和供应链岗位的匹配度。",
-        tag: "面试表达",
-        sentences: [
-          {
-            text: "I am familiar with order follow-up, supplier communication, production planning, and inventory tracking.",
-            translation: "我熟悉订单跟进、供应商沟通、生产计划和库存追踪。",
-            pronunciation: "停顿：I am familiar with / order follow-up / supplier communication / production planning / and inventory tracking. 重读：familiar, follow-up, communication, planning, tracking。易错：familiar 重音在 mil。",
-            words: [["be familiar with", "熟悉"], ["order follow-up", "订单跟进"], ["inventory tracking", "库存追踪"]],
-            explain: "be familiar with 后面可以接多个名词短语。面试中这句适合快速展示岗位相关经验。"
-          },
-          {
-            text: "I am interested in this role because it combines communication, problem-solving, and operational coordination.",
-            translation: "我对这个岗位感兴趣，因为它结合了沟通、问题解决和运营协调。",
-            pronunciation: "停顿：I am interested in this role / because it combines communication / problem-solving / and operational coordination. 重读：role, combines, communication, problem-solving, coordination。易错：coordination 重音在 na 前后的位置，要跟读朗读按钮。",
-            words: [["role", "岗位，角色"], ["combine", "结合"], ["operational coordination", "运营协调"]],
-            explain: "because 引导原因从句。it 指代 this role，combines 后面接三个并列能力。"
-          },
-          {
-            text: "When I handle urgent tasks, I first clarify the priority and then communicate the timeline with all related teams.",
-            translation: "当我处理紧急任务时，我会先确认优先级，然后和所有相关团队沟通时间线。",
-            pronunciation: "停顿：When I handle urgent tasks / I first clarify the priority / and then communicate the timeline / with all related teams. 重读：urgent tasks, clarify, priority, timeline, related teams。易错：priority 重音在 OR。",
-            words: [["urgent tasks", "紧急任务"], ["clarify the priority", "确认优先级"], ["timeline", "时间线，时间安排"]],
-            explain: "When 引导时间从句，主句用 first 和 then 展示处理步骤。适合回答如何处理紧急任务。"
-          },
-          {
-            text: "I believe this position is a good match for my communication skills and my interest in supply chain operations.",
-            translation: "我认为这个岗位很适合我的沟通能力以及我对供应链运营的兴趣。",
-            pronunciation: "停顿：I believe this position is a good match / for my communication skills / and my interest in supply chain operations. 重读：position, good match, communication skills, interest, operations。易错：position 的 si 发轻音，不要读成中文“西”。",
-            words: [["position", "职位，岗位"], ["a good match for", "很适合……"], ["communication skills", "沟通能力"]],
-            explain: "I believe 后面接完整句表达观点。a good match for 用来说明岗位匹配度，for 后面接两个并列名词短语。"
-          }
-        ]
+        title: "Day 6：茶水间寒暄",
+        focus: "场景目标：用轻松话题建立联系，并自然结束对话回到工作。",
+        roles: ["A：Ben（新员工）", "B：Grace（财务同事）"],
+        lines: [
+          ["A", "Morning. I don't think we've met—I'm Ben from the planning team.", "早上好。我们好像还没见过——我是计划团队的 Ben。"],
+          ["B", "Hi Ben, I'm Grace from Finance. How's your first week going?", "嗨，Ben，我是财务部的 Grace。第一周感觉怎么样？"],
+          ["A", "Pretty well, thanks. I'm still learning where everything is.", "挺好的，谢谢。我还在熟悉各个地方。"],
+          ["B", "It takes a few days. Have you found a good place for lunch yet?", "需要几天适应。你找到合适的午餐地点了吗？"],
+          ["A", "Not yet. Do you have any recommendations nearby?", "还没有。附近有什么推荐吗？"],
+          ["B", "There's a good noodle place across the street. A few of us are going today.", "街对面有家不错的面馆。我们几个人今天会去。"],
+          ["A", "That sounds great. I'd be happy to join if that's okay.", "听起来很好。如果方便的话我很乐意一起去。"],
+          ["B", "Absolutely. I'll message you at noon. See you later.", "当然可以。我中午给你发消息。回头见。"],
+          ["A", "Great, thanks. I'd better get back to it.", "太好了，谢谢。我得回去继续忙了。"],
+          ["B", "Same here. Catch you later.", "我也是。回头见。"]
+        ],
+        phrases: [["I don't think we've met.", "我们好像还没见过。"], ["How's your first week going?", "你第一周过得怎么样？"], ["I'd better get back to it.", "我得回去继续忙了。"]],
+        practice: "用通勤、午餐或周末作为话题，进行一段 30 秒的办公室寒暄。",
+        result: "Ben 与 Grace 完成初次认识，并约好 <strong>中午一起吃饭</strong>。"
+      },
+      {
+        title: "Day 7：确认任务要求",
+        focus: "场景目标：在开始工作前澄清范围、输出形式和截止时间。",
+        roles: ["A：Olivia（主管）", "B：Kevin（分析师）"],
+        lines: [
+          ["A", "Kevin, have you got a minute?", "Kevin，现在方便吗？"],
+          ["B", "Sure. What do you need?", "方便。需要我做什么？"],
+          ["A", "Could you prepare a sales summary for Monday's meeting?", "你可以为周一的会议准备一份销售总结吗？"],
+          ["B", "Sure. Just to clarify, which markets should I include?", "可以。确认一下，我应该包含哪些市场？"],
+          ["A", "Please cover China, Japan, and South Korea for the second quarter.", "请包含第二季度的中国、日本和韩国市场。"],
+          ["B", "Would you like a detailed report or a short slide deck?", "你希望是一份详细报告，还是简短的幻灯片？"],
+          ["A", "A five-slide deck is enough. Focus on revenue, growth, and major risks.", "五页幻灯片就够了。重点是收入、增长和主要风险。"],
+          ["B", "Understood. Who should review the first draft?", "明白。初稿应该由谁审阅？"],
+          ["A", "Send it to me by 3 p.m. Friday, and I'll give you comments that evening.", "周五下午 3 点前发给我，我当晚给你反馈。"],
+          ["B", "Got it: three markets, five slides, first draft by Friday at three.", "收到：三个市场、五页、周五三点前交初稿。"],
+          ["A", "Exactly. Thanks, Kevin.", "没错。谢谢你，Kevin。"]
+        ],
+        phrases: [["Have you got a minute?", "现在方便吗？"], ["Just to clarify...", "确认一下……"], ["Got it.", "收到，明白了。"]],
+        practice: "选择一项真实任务，确认范围、格式、审阅人和截止时间。",
+        result: "Kevin 明确了 <strong>三个市场、五页幻灯片、周五 3 点</strong> 三项要求。"
+      },
+      {
+        title: "Day 8：日常进度更新",
+        focus: "场景目标：用已完成、进行中和下一步三部分汇报工作。",
+        roles: ["A：Rachel（团队主管）", "B：Tom（项目成员）"],
+        lines: [
+          ["A", "Hey Tom, how's it going?", "嘿，Tom，最近怎么样？"],
+          ["B", "Not bad. Busy, but we're making progress.", "还不错。挺忙的，不过有进展。"],
+          ["A", "Can you give me a quick update on the onboarding project?", "可以快速更新一下入职项目吗？"],
+          ["B", "Sure. We've completed the employee guide and the system checklist.", "可以。我们已经完成员工指南和系统检查表。"],
+          ["A", "Good. What's still in progress?", "很好。哪些还在进行中？"],
+          ["B", "The training videos are being reviewed by HR. We expect approval tomorrow.", "培训视频正在由人力资源部审阅，预计明天批准。"],
+          ["A", "Is anything likely to delay the launch?", "有什么可能会推迟上线吗？"],
+          ["B", "No major risk right now. We only need IT to confirm account access.", "目前没有重大风险。只需要 IT 确认账号权限。"],
+          ["A", "Please follow up with IT today and update me by four.", "请今天跟进 IT，并在四点前更新我。"],
+          ["B", "Will do. The next step is to test the full process on Thursday.", "好的。下一步是周四测试完整流程。"],
+          ["A", "Sounds good. Keep me posted.", "听起来不错。有新情况随时告诉我。"]
+        ],
+        phrases: [["How's it going?", "进展怎么样？"], ["Can you give me a quick update?", "可以快速更新一下吗？"], ["Keep me posted.", "有新情况随时告诉我。"]],
+        practice: "用 3 句话汇报你的一项任务：已完成、进行中、下一步。",
+        result: "项目无重大风险；Tom 今天跟进 <strong>IT 权限</strong>，周四做完整测试。"
+      },
+      {
+        title: "Day 9：项目里程碑进展",
+        focus: "场景目标：说明里程碑状态、与原计划的偏差和恢复计划。",
+        roles: ["A：Victor（项目总监）", "B：Helen（项目经理）"],
+        lines: [
+          ["A", "Morning, Helen. Can we do a quick check-in?", "早，Helen。我们快速对一下进度好吗？"],
+          ["B", "Sure. I've got the latest numbers here.", "可以。我这里有最新数据。"],
+          ["A", "Where do we stand on the prototype milestone?", "原型里程碑目前进展如何？"],
+          ["B", "The design is complete, and engineering has finished 80 percent of the build.", "设计已完成，工程团队已完成 80% 的制作。"],
+          ["A", "Are we still on track for the July 28 review?", "我们还能按计划在 7 月 28 日评审吗？"],
+          ["B", "We're two days behind because one component failed testing.", "我们落后两天，因为一个部件未通过测试。"],
+          ["A", "How does that affect the final delivery date?", "这会如何影响最终交付日期？"],
+          ["B", "It doesn't change the final date yet. The team can recover one day this weekend.", "目前不会改变最终日期。团队本周末可以追回一天。"],
+          ["A", "What do you need to protect the milestone?", "为了确保里程碑，你需要什么？"],
+          ["B", "We need Quality to prioritize the retest tomorrow morning.", "我们需要质量团队明早优先安排重新测试。"],
+          ["A", "Okay. I'll speak to Quality right after this.", "好。我一会儿就去和质量团队沟通。"]
+        ],
+        phrases: [["Can we do a quick check-in?", "我们快速对一下进度好吗？"], ["Where do we stand on...?", "……目前进展如何？"], ["Are we still on track?", "我们还在按计划推进吗？"]],
+        practice: "选择一个项目节点，用完成比例、偏差天数和恢复行动进行汇报。",
+        result: "原型制作完成 <strong>80%</strong>、落后两天；质量团队明早优先复测。"
+      },
+      {
+        title: "Day 10：汇报项目阻碍",
+        focus: "场景目标：清楚说明阻碍、业务影响和需要主管做出的决定。",
+        roles: ["A：Jack（开发负责人）", "B：Emma（项目负责人）"],
+        lines: [
+          ["A", "Emma, got a sec? We've hit a snag.", "Emma，有空吗？我们碰到点麻烦。"],
+          ["B", "Yeah. Talk me through it.", "有。你跟我说说怎么回事。"],
+          ["A", "There's a blocker on the payment integration.", "支付集成上有一个阻碍。"],
+          ["B", "What's preventing the team from moving forward?", "是什么让团队无法继续推进？"],
+          ["A", "We still don't have the test account from the external provider.", "我们还没有收到外部服务商的测试账号。"],
+          ["B", "How long has it been pending?", "这件事已经搁置多久了？"],
+          ["A", "Three business days. If we don't get it today, testing will slip into next week.", "三个工作日。如果今天拿不到，测试会推迟到下周。"],
+          ["B", "Have you escalated it to their account manager?", "你升级给他们的客户经理了吗？"],
+          ["A", "Yes, but I need your help contacting their regional director.", "已经升级了，但我需要你帮忙联系他们的区域总监。"],
+          ["B", "Send me the email trail. I'll call the director before noon.", "把邮件记录发给我。我会在中午前给总监打电话。"],
+          ["A", "Thanks. I'll forward everything now.", "谢谢。我现在就把所有邮件转给你。"]
+        ],
+        phrases: [["Got a sec?", "有空说两句吗？"], ["We've hit a snag.", "我们碰到点麻烦。"], ["Talk me through it.", "你跟我说说怎么回事。"]],
+        practice: "用“阻碍—已等待多久—影响—需要的支持”汇报一个问题。",
+        result: "测试账号已等待三天；Emma 会在 <strong>中午前升级至区域总监</strong>。"
+      },
+      {
+        title: "Day 11：确认会议行动项",
+        focus: "场景目标：在会议结束前确认每项任务、负责人和完成时间。",
+        roles: ["A：Lucas（会议主持人）", "B：Ivy（团队成员）"],
+        lines: [
+          ["A", "Okay, I think that's everything on the agenda.", "好，议程上的内容应该都说完了。"],
+          ["B", "Yep. We just need to make sure everyone's clear on the next steps.", "对。我们只需要确认大家都清楚下一步。"],
+          ["A", "Before we wrap up, let's confirm the action items.", "结束前，我们确认一下行动项。"],
+          ["B", "Sure. I'll update the project timeline by tomorrow morning.", "好的。我会在明早前更新项目时间表。"],
+          ["A", "Great. Daniel will confirm the budget with Finance by Wednesday.", "很好。Daniel 会在周三前与财务确认预算。"],
+          ["B", "And Mia is responsible for scheduling the customer workshop, correct?", "Mia 负责安排客户研讨会，对吗？"],
+          ["A", "Correct. She'll propose three dates by the end of today.", "对。她会在今天结束前提出三个日期。"],
+          ["B", "Who will share the meeting notes?", "谁来分享会议纪要？"],
+          ["A", "I will. I'll send the notes and the action list within an hour.", "我来。我会在一小时内发送纪要和行动清单。"],
+          ["B", "Perfect. I'll let you know if anything is missing.", "很好。如有遗漏我会告诉你。"],
+          ["A", "Great. Thanks, everyone. Let's call it a day.", "好。谢谢大家。今天就到这里吧。"]
+        ],
+        phrases: [["I think that's everything.", "应该都说完了。"], ["Before we wrap up...", "结束前……"], ["Let's call it a day.", "今天就到这里吧。"]],
+        practice: "为最近一次会议总结三项行动，分别写出负责人和截止时间。",
+        result: "时间表、预算、客户研讨会均已明确 <strong>负责人和截止时间</strong>。"
+      },
+      {
+        title: "Day 12：礼貌表达不同意见",
+        focus: "场景目标：先认可共同目标，再说明顾虑并提出可行替代方案。",
+        roles: ["A：Ryan（市场经理）", "B：Claire（运营经理）"],
+        lines: [
+          ["A", "Claire, can I run an idea by you?", "Claire，我能和你商量一个想法吗？"],
+          ["B", "Sure. Let's hear it.", "当然。说来听听。"],
+          ["A", "I think we should launch the campaign in all five markets at once.", "我认为我们应该同时在五个市场上线活动。"],
+          ["B", "I understand the benefit of a single launch, but I'm concerned about capacity.", "我理解统一上线的好处，但我担心产能。"],
+          ["A", "The deadline is important. What specific risk do you see?", "截止时间很重要。你看到的具体风险是什么？"],
+          ["B", "Customer Support hasn't been trained, and two markets still need legal approval.", "客服尚未培训，两个市场仍需法律审批。"],
+          ["A", "That's a fair point. What would you suggest instead?", "这个观点合理。你建议怎么做？"],
+          ["B", "We could launch in three approved markets first and add the other two a week later.", "我们可以先在三个已批准的市场上线，一周后再加入另外两个。"],
+          ["A", "That keeps most of the schedule intact. Let's check it with Legal today.", "这样能保留大部分计划。我们今天和法务确认一下。"],
+          ["B", "Agreed. I'll prepare a phased-launch option for the review.", "同意。我会准备一个分阶段上线方案供评审。"],
+          ["A", "Perfect. Let's pick this up again tomorrow.", "很好。我们明天再接着讨论。"]
+        ],
+        phrases: [["Can I run an idea by you?", "我能和你商量个想法吗？"], ["That's a fair point.", "这个观点合理。"], ["What would you suggest instead?", "那你有什么替代建议？"]],
+        practice: "针对一个计划提出不同意见，包含认可、顾虑和替代方案。",
+        result: "双方接受 <strong>分阶段上线</strong> 思路，并先与法务确认。"
+      },
+      {
+        title: "Day 13：协调跨部门优先级",
+        focus: "场景目标：解释紧急任务的业务影响，并与另一团队协商资源。",
+        roles: ["A：Fiona（销售运营）", "B：George（数据团队）"],
+        lines: [
+          ["A", "Hey George, I know your team's swamped, but can I ask a favor?", "嘿，George，我知道你们团队忙不过来，不过能帮个忙吗？"],
+          ["B", "You can ask. I can't promise anything yet, though.", "你先说，不过我现在还不能保证。"],
+          ["A", "George, could your team prioritize the customer dashboard this week?", "George，你的团队本周可以优先处理客户仪表板吗？"],
+          ["B", "We're already committed to the monthly finance report. How urgent is this?", "我们已经在做月度财务报告。这件事有多紧急？"],
+          ["A", "The customer has a board meeting Friday, and the renewal depends on these figures.", "客户周五要开董事会，续约取决于这些数据。"],
+          ["B", "I understand the impact, but I can't move the entire team.", "我理解影响，但无法调动整个团队。"],
+          ["A", "Could one analyst complete the key metrics by Thursday noon?", "能否由一位分析师在周四中午前完成关键指标？"],
+          ["B", "That may work if Finance accepts its report Friday morning.", "如果财务同意周五上午收到报告，或许可行。"],
+          ["A", "I'll confirm that with Finance and send you the exact metrics today.", "我会和财务确认，并在今天把具体指标发给你。"],
+          ["B", "Then I'll assign an analyst as soon as you confirm.", "那你确认后，我会立即安排一位分析师。"],
+          ["A", "That's a big help. Thanks, George.", "这帮了大忙。谢谢你，George。"]
+        ],
+        phrases: [["Can I ask a favor?", "能帮个忙吗？"], ["I can't promise anything yet.", "我现在还不能保证。"], ["That's a big help.", "这帮了大忙。"]],
+        practice: "为一项紧急任务说明业务价值，并提出一个最小资源方案。",
+        result: "双方拟安排 <strong>一位分析师</strong>；Fiona 先与财务确认时间调整。"
+      },
+      {
+        title: "Day 14：请求工作反馈",
+        focus: "场景目标：主动获取具体反馈，确认哪些做法应保留、哪些需要改进。",
+        roles: ["A：Ethan（初级顾问）", "B：Sarah（项目经理）"],
+        lines: [
+          ["A", "Hey Sarah, have you got five minutes?", "嘿，Sarah，有五分钟吗？"],
+          ["B", "Sure. Is this about yesterday's presentation?", "有啊。是想说昨天的演示吗？"],
+          ["A", "Sarah, do you have a few minutes to give me feedback on yesterday's presentation?", "Sarah，你有几分钟可以反馈一下我昨天的演示吗？"],
+          ["B", "Of course. Your structure was clear, and the customer followed the main message.", "当然。你的结构很清楚，客户理解了主要信息。"],
+          ["A", "Thanks. What could I improve for the next presentation?", "谢谢。下次演示我可以改进什么？"],
+          ["B", "You moved through the data slides too quickly and didn't pause for questions.", "数据页讲得太快，也没有停下来让客户提问。"],
+          ["A", "Would it help if I summarized each chart in one sentence?", "如果我用一句话总结每张图，会有帮助吗？"],
+          ["B", "Yes. Also, ask the audience a check-in question after each section.", "会。每个部分结束后也可以问一个确认理解的问题。"],
+          ["A", "That's helpful. Is there anything I should continue doing?", "很有帮助。有什么是我应该继续保持的吗？"],
+          ["B", "Keep using customer examples. They made the proposal feel practical.", "继续使用客户案例。它们让方案更实际。"],
+          ["A", "Got it. Thanks for being honest—that really helps.", "明白。谢谢你坦诚反馈，真的很有帮助。"]
+        ],
+        phrases: [["Have you got five minutes?", "有五分钟吗？"], ["What could I improve?", "我可以改进什么？"], ["That really helps.", "这真的很有帮助。"]],
+        practice: "就最近的一项工作，询问一个改进点和一个应该保持的优点。",
+        result: "Ethan 将放慢数据部分、增加互动，并继续使用 <strong>客户案例</strong>。"
+      },
+      {
+        title: "Day 15：向供应商确认交期",
+        focus: "场景目标：获得明确的发货和到货日期，并要求书面确认。",
+        roles: ["A：Nora（采购专员）", "B：Sam（供应商客服）"],
+        lines: [
+          ["A", "Hi Sam, it's Nora. Is now a good time?", "嗨，Sam，我是 Nora。现在方便说话吗？"],
+          ["B", "Hi Nora. Sure, go ahead.", "嗨，Nora。方便，你说吧。"],
+          ["A", "I'm calling to confirm the delivery date for order PO-7842.", "我打电话是想确认订单 PO-7842 的交期。"],
+          ["B", "Let me check. The parts are scheduled to leave our factory on August 3.", "我查一下。零件计划 8 月 3 日从我们工厂发出。"],
+          ["A", "Our system shows an August 3 arrival date, not a shipping date.", "我们的系统显示 8 月 3 日是到货日期，不是发货日期。"],
+          ["B", "You're right. There seems to be a difference in the records.", "你说得对。记录似乎有差异。"],
+          ["A", "Could you confirm the earliest possible arrival date today?", "你可以今天确认最早的到货日期吗？"],
+          ["B", "I'll speak with production and logistics right away.", "我马上与生产和物流沟通。"],
+          ["A", "Please send the confirmed date by email before 2 p.m.", "请在下午两点前通过邮件发送确认日期。"],
+          ["B", "Understood. I'll also explain the reason if the date has changed.", "明白。如果日期有变化，我也会说明原因。"],
+          ["A", "Thanks, Sam. I'll look out for your email.", "谢谢，Sam。我等你的邮件。"]
+        ],
+        phrases: [["Is now a good time?", "现在方便说话吗？"], ["Go ahead.", "你说吧。"], ["I'll look out for your email.", "我等你的邮件。"]],
+        practice: "用一个订单号，分别确认发货日期和预计到货日期。",
+        result: "供应商会协调生产与物流，并在 <strong>下午 2 点前</strong> 书面确认到货日期。"
+      },
+      {
+        title: "Day 16：请同事帮忙",
+        focus: "场景目标：自然开口请同事帮忙，说明工作量，并确认不会影响对方的重要任务。",
+        roles: ["A：Peter（项目协调员）", "B：Linda（团队同事）"],
+        lines: [
+          ["A", "Hey Linda, are you in the middle of something?", "嘿，Linda，你正在忙吗？"],
+          ["B", "A little, but go ahead. What's up?", "有一点，不过你说吧。怎么了？"],
+          ["A", "I could use a hand with the customer list for tomorrow's workshop.", "我需要有人帮忙整理明天研讨会的客户名单。"],
+          ["B", "Sure. What exactly do you need me to do?", "可以。具体需要我做什么？"],
+          ["A", "Could you check the job titles and remove any duplicate names?", "你能检查职位名称并删除重复姓名吗？"],
+          ["B", "How many names are we talking about?", "大概有多少人？"],
+          ["A", "Around sixty. It should take about half an hour.", "大约六十人，应该需要半小时左右。"],
+          ["B", "Okay. I can do it after I finish the sales report.", "好。我完成销售报告后可以做。"],
+          ["A", "Would 3 p.m. work? No worries if that's too tight.", "下午三点可以吗？如果太赶也没关系。"],
+          ["B", "Three is fine. Send me the file, and I'll take a look.", "三点没问题。把文件发给我，我来看一下。"],
+          ["A", "You're a lifesaver. Thanks!", "你真是救星。谢谢！"]
+        ],
+        phrases: [["I could use a hand with...", "我需要有人帮忙……"], ["What exactly do you need me to do?", "具体需要我做什么？"], ["No worries if that's too tight.", "如果太赶也没关系。"]],
+        practice: "请同事帮你完成一项 30 分钟左右的小任务，说明内容和希望完成的时间。",
+        result: "Linda 会在销售报告完成后检查客户名单，并在 <strong>下午三点前</strong> 发回。"
+      },
+      {
+        title: "Day 17：确认文件版本",
+        focus: "场景目标：发现文件版本混乱时，确认正确版本、修改位置和文件命名方式。",
+        roles: ["A：Wendy（市场专员）", "B：Chris（项目同事）"],
+        lines: [
+          ["A", "Hey Chris, quick question about the client deck.", "嘿，Chris，问一下客户演示文稿。"],
+          ["B", "Sure. What about it?", "好啊，怎么了？"],
+          ["A", "I've got two files here, and both say 'final.' Which one are we using?", "我这里有两个文件，都写着“最终版”。我们用哪个？"],
+          ["B", "Let me check. Does one of them have today's date?", "我看看。其中一个有今天的日期吗？"],
+          ["A", "Yes, but the other one says 'final_v3.'", "有，但另一个写着“final_v3”。"],
+          ["B", "Use the one with today's date. I updated the pricing slide this morning.", "用今天日期的那个。我今早更新了报价页。"],
+          ["A", "Good catch. I was about to edit the older one.", "幸好问了。我正准备修改旧版。"],
+          ["B", "I'll move the old versions into an archive folder.", "我会把旧版本移到归档文件夹。"],
+          ["A", "Could you also rename the latest one 'Client_Deck_July19'?", "也可以把最新版重命名为 Client_Deck_July19 吗？"],
+          ["B", "Yep, doing it now. That should make it clearer.", "可以，现在就改。这样应该更清楚。"],
+          ["A", "Perfect. I'll make my changes there.", "太好了。我就在那个文件里修改。"]
+        ],
+        phrases: [["Quick question about...", "快速问一下……"], ["Which one are we using?", "我们用哪个？"], ["I was about to...", "我正准备……"]],
+        practice: "设置两个容易混淆的文件名，确认最新版、修改内容和新的命名方式。",
+        result: "双方确定使用 <strong>当天日期版本</strong>，旧版移入归档文件夹。"
+      },
+      {
+        title: "Day 18：联系 IT 解决登录问题",
+        focus: "场景目标：用日常语言说明系统问题、已经尝试的方法和临时解决方案。",
+        roles: ["A：Alex（员工）", "B：June（IT 支持）"],
+        lines: [
+          ["A", "Hi June, sorry to bother you. I can't log in to the expense system.", "嗨，June，不好意思打扰了。我登录不了报销系统。"],
+          ["B", "No problem. What happens when you try?", "没关系。你登录时出现什么情况？"],
+          ["A", "It says my password is wrong, but I reset it this morning.", "它提示密码错误，但我今天早上才重置过。"],
+          ["B", "Okay. Have you tried closing the browser and signing in again?", "好。你试过关掉浏览器再重新登录吗？"],
+          ["A", "Yeah, twice. I also cleared the cache.", "试过两次。我还清除了缓存。"],
+          ["B", "Thanks for checking. Your account may be locked.", "谢谢你先检查了。你的账号可能被锁了。"],
+          ["A", "Can you unlock it? I need to submit an expense today.", "你能解锁吗？我今天要提交一笔报销。"],
+          ["B", "I can, but it may take about twenty minutes to update.", "可以，不过系统更新可能需要二十分钟。"],
+          ["A", "That's fine. Is there anything I can do in the meantime?", "没问题。等待期间我能做什么吗？"],
+          ["B", "Use the mobile app for now. I'll message you when the account is ready.", "先用手机应用吧。账号恢复后我给你发消息。"],
+          ["A", "Great, thanks for the quick help.", "太好了，谢谢你这么快帮忙。"]
+        ],
+        phrases: [["Sorry to bother you.", "不好意思打扰了。"], ["What happens when you try?", "你尝试时出现什么情况？"], ["in the meantime", "在此期间"]],
+        practice: "描述一个软件问题、你已经试过的两种方法，以及工作的紧急程度。",
+        result: "IT 将解锁账号；Alex 等待时先用 <strong>手机应用</strong> 提交报销。"
+      },
+      {
+        title: "Day 19：处理物流延误",
+        focus: "场景目标：查明延误原因、最新位置和新的预计到达时间。",
+        roles: ["A：Monica（物流协调员）", "B：David（承运商客服）"],
+        lines: [
+          ["A", "Hi David, it's Monica. Have you got a moment to check a shipment?", "嗨，David，我是 Monica。能帮我查一下货件吗？"],
+          ["B", "Sure. Send me the reference number.", "可以。把编号给我。"],
+          ["A", "David, shipment SH-902 hasn't arrived at our distribution center.", "David，货件 SH-902 还没有到达我们的配送中心。"],
+          ["B", "I'll check the tracking record. It was held at the port for inspection.", "我查一下追踪记录。它在港口因检查被扣留了。"],
+          ["A", "Has the inspection been completed?", "检查完成了吗？"],
+          ["B", "Yes, it was released this morning and is waiting for a truck.", "完成了。今天早上已经放行，正在等卡车。"],
+          ["A", "What is the revised estimated arrival time?", "更新后的预计到达时间是什么时候？"],
+          ["B", "Tomorrow between 2 and 4 p.m., if traffic is normal.", "如果交通正常，明天下午 2 点到 4 点之间。"],
+          ["A", "Please arrange priority delivery and update the tracking page.", "请安排优先配送并更新追踪页面。"],
+          ["B", "I will, and I'll notify you when the truck leaves the port.", "好的。卡车离港时我会通知你。"],
+          ["A", "Thanks. Please keep me in the loop.", "谢谢。有新进展请随时告诉我。"]
+        ],
+        phrases: [["Have you got a moment?", "现在有空吗？"], ["Send me the reference number.", "把编号给我。"], ["Keep me in the loop.", "有新进展随时告诉我。"]],
+        practice: "选择一个物流延误原因，确认当前位置、新 ETA 和下次更新时间。",
+        result: "货物已放行，将优先配送，预计 <strong>明天下午 2-4 点</strong> 到达。"
+      },
+      {
+        title: "Day 20：沟通质量缺陷",
+        focus: "场景目标：客观描述缺陷、隔离范围并要求临时与长期纠正措施。",
+        roles: ["A：Henry（质量工程师）", "B：Anna（供应商质量经理）"],
+        lines: [
+          ["A", "Hi Anna, do you have a minute? We found an issue with today's delivery.", "嗨，Anna，有空吗？今天到货的零件有点问题。"],
+          ["B", "Oh, okay. What did you find?", "哦，好的。发现什么问题了？"],
+          ["A", "Anna, incoming inspection found scratches on 18 of the 100 housings.", "Anna，来料检验发现 100 个外壳中有 18 个有划痕。"],
+          ["B", "Are the scratches outside the cosmetic limit?", "这些划痕超出了外观标准吗？"],
+          ["A", "Yes. I've sent photos and the inspection report for reference.", "是的。我已经发送照片和检验报告供参考。"],
+          ["B", "We'll check the packing and handling records immediately.", "我们会立即检查包装和搬运记录。"],
+          ["A", "Please also contain any stock from the same production lot.", "也请隔离同一生产批次的所有库存。"],
+          ["B", "Understood. Do you need replacement parts before the investigation is complete?", "明白。在调查完成前你们需要替换件吗？"],
+          ["A", "Yes, we need 20 inspected parts by Friday to avoid a line stop.", "需要。为避免停线，我们周五前需要 20 个检验合格的零件。"],
+          ["B", "We'll confirm containment and the replacement plan by 4 p.m.", "我们会在下午四点前确认隔离和替换计划。"],
+          ["A", "Okay, thanks. Give me a call if you need more photos.", "好，谢谢。如果还需要照片，给我打电话。"]
+        ],
+        phrases: [["We found an issue with...", "我们发现……有点问题。"], ["What did you find?", "发现什么问题了？"], ["Give me a call if...", "如果……就给我打电话。"]],
+        practice: "用缺陷数量、批次、照片证据和替换需求描述一次质量异常。",
+        result: "供应商隔离同批库存，并在 <strong>周五前提供 20 个合格替换件</strong>。"
+      },
+      {
+        title: "Day 21：回应客户投诉",
+        focus: "场景目标：表达理解，不急于辩解，并给出调查范围和更新时间。",
+        roles: ["A：Karen（客户）", "B：Daniel（客户成功经理）"],
+        lines: [
+          ["B", "Hi Karen, thanks for calling. How can I help?", "嗨，Karen，谢谢来电。有什么我可以帮你的？"],
+          ["A", "Daniel, this is the second time our weekly report has arrived late.", "Daniel，这是我们的周报第二次延迟收到。"],
+          ["B", "I understand how frustrating that is, especially before your management meeting.", "我理解这让人很沮丧，尤其是在你们管理层会议前。"],
+          ["A", "We need reliable data every Monday morning.", "我们每周一早上都需要可靠的数据。"],
+          ["B", "You're right. I'm reviewing the data process and the delivery schedule today.", "你说得对。我今天会检查数据流程和发送计划。"],
+          ["A", "Can you make sure this doesn't happen again next week?", "你能确保下周不再发生吗？"],
+          ["B", "I'll add a Friday validation step and assign a backup owner for Monday delivery.", "我会增加周五验证步骤，并为周一发送安排一名备用负责人。"],
+          ["A", "When will you confirm the corrective plan?", "你什么时候确认纠正计划？"],
+          ["B", "I'll send it by 3 p.m. today and call you tomorrow to review it.", "我今天下午三点前发送，并在明天打电话和你一起审阅。"],
+          ["A", "All right. I'll wait for your update this afternoon.", "好。我等你今天下午的更新。"],
+          ["B", "Thanks, Karen. I'll make sure you have it on time.", "谢谢，Karen。我会确保按时发给你。"]
+        ],
+        phrases: [["How can I help?", "有什么我可以帮你的？"], ["I understand how frustrating that is.", "我理解这有多令人沮丧。"], ["I'll make sure...", "我会确保……"]],
+        practice: "回应一个服务延迟投诉：表达理解、承诺调查、提出预防行动和更新时间。",
+        result: "Daniel 将增加 <strong>周五验证和备用负责人</strong>，今天三点前发送纠正计划。"
+      },
+      {
+        title: "Day 22：申请延长截止时间",
+        focus: "场景目标：尽早说明无法按期完成的原因，并提出清楚、可信的新安排。",
+        roles: ["A：Zoe（分析师）", "B：Martin（团队主管）"],
+        lines: [
+          ["A", "Hey Martin, do you have a minute to talk about the report?", "嘿，Martin，能聊一下那份报告吗？"],
+          ["B", "Sure. How's it coming along?", "可以。进展怎么样？"],
+          ["A", "I'm making progress, but I don't think I can finish a solid version by three.", "有进展，但我觉得三点前做不出一个完整可靠的版本。"],
+          ["B", "What's holding you up?", "是什么耽误了进度？"],
+          ["A", "The sales data came in late, and two regions have missing figures.", "销售数据来晚了，而且两个地区的数据不完整。"],
+          ["B", "How much more time do you need?", "你还需要多长时间？"],
+          ["A", "Could I send you the full report by 10 tomorrow morning?", "我可以明天上午十点前把完整报告发给你吗？"],
+          ["B", "The director needs something today. Can you send a short summary first?", "总监今天需要一些内容。你能先发一份简短摘要吗？"],
+          ["A", "Yes. I can send the key numbers and open issues by four.", "可以。我四点前发关键数据和未解决问题。"],
+          ["B", "That works. Summary today, full report tomorrow at ten.", "可以。今天发摘要，明天十点发完整报告。"],
+          ["A", "Thanks for the flexibility. I'll keep you posted.", "谢谢你灵活安排。我会随时同步进展。"]
+        ],
+        phrases: [["How's it coming along?", "进展得怎么样？"], ["What's holding you up?", "是什么耽误了进度？"], ["I'll keep you posted.", "我会随时同步进展。"]],
+        practice: "为一项无法按时完成的任务说明原因，并提出“先交摘要、后交完整版”的安排。",
+        result: "Zoe 今天四点前交 <strong>简短摘要</strong>，明天十点交完整报告。"
+      },
+      {
+        title: "Day 23：为会议订午餐",
+        focus: "场景目标：确认人数、预算、饮食要求和送达时间，避免现场遗漏。",
+        roles: ["A：Jason（会议组织者）", "B：Emily（行政同事）"],
+        lines: [
+          ["A", "Hey Emily, could you help me sort out lunch for Friday's workshop?", "嘿，Emily，能帮我安排一下周五研讨会的午餐吗？"],
+          ["B", "Sure. How many people are we feeding?", "可以。有多少人用餐？"],
+          ["A", "Twelve at the moment, but let's order for fourteen just in case.", "目前十二人，不过保险起见订十四份吧。"],
+          ["B", "Okay. Any dietary requirements?", "好。有饮食要求吗？"],
+          ["A", "Two people are vegetarian, and one person can't have nuts.", "两位吃素，还有一位不能吃坚果。"],
+          ["B", "Got it. What's the budget per person?", "明白。每人的预算是多少？"],
+          ["A", "Around 80 yuan, including drinks.", "包括饮料在内，大约每人八十元。"],
+          ["B", "What time should it arrive?", "应该几点送到？"],
+          ["A", "By 11:45, please. The morning session ends at noon.", "请在十一点四十五前送到。上午的会议十二点结束。"],
+          ["B", "No problem. I'll send you the menu before I place the order.", "没问题。下单前我先把菜单发给你。"],
+          ["A", "Perfect. Thanks for taking care of it.", "太好了。谢谢你帮忙安排。"]
+        ],
+        phrases: [["How many people are we feeding?", "有多少人用餐？"], ["Any dietary requirements?", "有饮食要求吗？"], ["just in case", "以防万一"]],
+        practice: "为一次 10 人以上的会议订餐，确认人数、忌口、预算和时间。",
+        result: "Emily 将按 <strong>十四人</strong> 准备午餐，包含素食和无坚果选项。"
+      },
+      {
+        title: "Day 24：申请更换办公设备",
+        focus: "场景目标：描述设备故障、已经尝试的方法和它对日常工作的实际影响。",
+        roles: ["A：Megan（员工）", "B：Robert（办公室支持）"],
+        lines: [
+          ["A", "Hi Robert, could I ask you about my laptop?", "嗨，Robert，我能问一下笔记本电脑的问题吗？"],
+          ["B", "Sure. What's going on with it?", "可以。电脑怎么了？"],
+          ["A", "It keeps freezing during video calls, and the battery barely lasts an hour.", "它在视频会议时总是死机，电池也几乎撑不过一小时。"],
+          ["B", "That doesn't sound good. Have you had IT take a look?", "听起来不太好。你找 IT 检查过吗？"],
+          ["A", "Yes. They reinstalled the software, but it didn't make much difference.", "找过。他们重装了软件，但没什么改善。"],
+          ["B", "How old is the laptop?", "这台电脑用了多久？"],
+          ["A", "Just over four years. It's slowing down my work quite a bit now.", "刚过四年。现在它明显拖慢了我的工作。"],
+          ["B", "Okay. Fill out the replacement form and attach the IT ticket.", "好。填写更换申请表，并附上 IT 工单。"],
+          ["A", "Will do. Can I borrow a spare laptop while it's being reviewed?", "好的。审核期间我能借一台备用电脑吗？"],
+          ["B", "Yes. Stop by after lunch, and I'll set one aside for you.", "可以。午饭后来找我，我给你留一台。"],
+          ["A", "That's great. Thanks, Robert.", "太好了。谢谢你，Robert。"]
+        ],
+        phrases: [["Could I ask you about...?", "我能问一下……吗？"], ["What's going on with it?", "它怎么了？"], ["It didn't make much difference.", "没什么改善。"]],
+        practice: "描述一件办公设备的两个问题、你已尝试的方法和需要的临时安排。",
+        result: "Megan 将提交更换申请，审核期间可在 <strong>午饭后领取备用电脑</strong>。"
+      },
+      {
+        title: "Day 25：请假与工作交接",
+        focus: "场景目标：提出请假请求，同时说明紧急事项、代理人和联系边界。",
+        roles: ["A：Lucy（团队成员）", "B：Andrew（主管）"],
+        lines: [
+          ["A", "Hey Andrew, is now a bad time?", "嘿，Andrew，现在方便吗？"],
+          ["B", "No, you're fine. Come in.", "方便。进来吧。"],
+          ["A", "Andrew, I'd like to take next Thursday and Friday off for a family matter.", "Andrew，我想因家庭事务在下周四和周五请假。"],
+          ["B", "That's fine. Is there anything urgent during those two days?", "可以。那两天有什么紧急事情吗？"],
+          ["A", "The weekly supplier update is due Friday morning.", "每周供应商更新在周五上午截止。"],
+          ["B", "Who can cover it while you're away?", "你不在时谁可以接手？"],
+          ["A", "I've spoken with Ben. He can send the update, and I'll prepare the data Wednesday.", "我已经和 Ben 沟通过。他可以发送更新，我会在周三准备好数据。"],
+          ["B", "Good. Please add the handover details to the team folder.", "很好。请把交接细节添加到团队文件夹。"],
+          ["A", "I will. I'll also be reachable by phone for anything critical.", "好的。如果有紧急情况，也可以电话联系我。"],
+          ["B", "Thanks, but disconnect unless it's truly urgent. I'll approve the request today.", "谢谢，不过除非真的紧急，否则好好休息。我今天会批准申请。"],
+          ["A", "Thanks, Andrew. I appreciate it.", "谢谢，Andrew。真的很感谢。"]
+        ],
+        phrases: [["Is now a bad time?", "现在方便吗？"], ["I'd like to take ... off.", "我想请……假。"], ["I appreciate it.", "真的很感谢。"]],
+        practice: "提出两天请假，说明一项截止任务、代理人和交接完成时间。",
+        result: "请假获批；Lucy 周三备好数据，由 <strong>Ben 周五发送更新</strong>。"
+      },
+      {
+        title: "Day 26：一对一绩效沟通",
+        focus: "场景目标：回顾表现、讨论困难并确定一个具体发展行动。",
+        roles: ["A：Michelle（主管）", "B：Leo（团队成员）"],
+        lines: [
+          ["A", "Hey Leo, how are things going?", "嘿，Leo，最近怎么样？"],
+          ["B", "Pretty good overall. It's been a busy quarter, though.", "总体挺好的。不过这个季度确实很忙。"],
+          ["A", "Leo, you've handled the customer transition very well this quarter.", "Leo，你本季度的客户过渡工作处理得很好。"],
+          ["B", "Thank you. Coordinating the regional teams was challenging but useful.", "谢谢。协调区域团队很有挑战，但也很有收获。"],
+          ["A", "What has been your biggest difficulty?", "你最大的困难是什么？"],
+          ["B", "I sometimes wait too long before escalating a delivery risk.", "我有时会等太久才升级交付风险。"],
+          ["A", "What would help you raise issues earlier?", "什么能帮助你更早提出问题？"],
+          ["B", "A clear risk threshold and more practice leading status meetings.", "清晰的风险升级标准，以及更多主持状态会议的练习。"],
+          ["A", "Let's create a risk checklist, and you can lead next Tuesday's meeting.", "我们一起建立风险清单，你来主持下周二的会议。"],
+          ["B", "That would be helpful. I'll draft the checklist before our next one-to-one.", "那会很有帮助。我会在下次一对一沟通前起草清单。"],
+          ["A", "Sounds like a plan. Let's check in again next Friday.", "就这么定。我们下周五再对一下进展。"]
+        ],
+        phrases: [["How are things going?", "最近怎么样？"], ["What would help you...?", "什么能帮助你……？"], ["Sounds like a plan.", "就这么定。"]],
+        practice: "总结一个成绩、一个困难，并和主管确认一个可执行的发展任务。",
+        result: "Leo 将建立 <strong>风险清单</strong>，并主持下周二的状态会议。"
+      },
+      {
+        title: "Day 27：英文面试沟通",
+        focus: "场景目标：用简洁例子说明经验、问题解决能力和岗位匹配度。",
+        roles: ["A：Interviewer（面试官）", "B：Nina（候选人）"],
+        lines: [
+          ["A", "Hi Nina, thanks for joining us today. How are you?", "嗨，Nina，谢谢你今天来参加面试。最近好吗？"],
+          ["B", "I'm good, thank you. I'm glad to be here.", "我很好，谢谢。很高兴来到这里。"],
+          ["A", "Could you briefly tell me about your supply chain experience?", "可以简要介绍一下你的供应链经验吗？"],
+          ["B", "I have three years of experience in order follow-up, planning, and supplier coordination.", "我有三年订单跟进、计划和供应商协调经验。"],
+          ["A", "Can you give me an example of a problem you solved?", "可以举一个你解决问题的例子吗？"],
+          ["B", "A key supplier once delayed a material that could have stopped production.", "有一次关键供应商延迟交付物料，可能导致生产停线。"],
+          ["A", "What action did you take?", "你采取了什么行动？"],
+          ["B", "I arranged a split shipment, adjusted the production sequence, and updated the customer.", "我安排了拆分发货、调整了生产顺序，并向客户更新情况。"],
+          ["A", "What was the result?", "结果如何？"],
+          ["B", "We avoided a line stop and delivered the customer order on time.", "我们避免了停线，并按时交付客户订单。"],
+          ["A", "That's a helpful example. Thanks for walking me through it.", "这个例子很有帮助。谢谢你详细说明。"]
+        ],
+        phrases: [["Thanks for joining us.", "谢谢你来参加。"], ["I'm glad to be here.", "很高兴来到这里。"], ["Thanks for walking me through it.", "谢谢你详细说明。"]],
+        practice: "用背景、行动、结果三部分讲述一个真实的工作或学习案例。",
+        result: "候选人用一个案例证明了 <strong>协调供应商和解决交付风险</strong> 的能力。"
+      },
+      {
+        title: "Day 28：客户方案演示",
+        focus: "场景目标：确认客户优先需求，解释方案并回应实施顾虑。",
+        roles: ["A：Daniel（方案顾问）", "B：Ms. Lee（客户）"],
+        lines: [
+          ["A", "Good afternoon, Ms. Lee. Can you see my screen okay?", "下午好，Lee 女士。您能看清我的屏幕吗？"],
+          ["B", "Yes, it looks fine. We can go ahead.", "可以，看得很清楚。我们开始吧。"],
+          ["A", "Before I begin, I'd like to confirm your top priority for this project.", "开始前，我想确认这个项目中您最优先考虑的事项。"],
+          ["B", "We need better inventory visibility without replacing our current system.", "我们需要提高库存可视性，但不更换当前系统。"],
+          ["A", "Understood. Our dashboard connects to your system and refreshes data every hour.", "明白。我们的仪表板连接现有系统，并每小时刷新数据。"],
+          ["B", "How long would implementation take?", "实施需要多长时间？"],
+          ["A", "The standard timeline is six weeks, including testing and user training.", "标准周期为六周，包括测试和用户培训。"],
+          ["B", "Can we start with one warehouse before expanding to the others?", "我们可以先从一个仓库开始，再扩展到其他仓库吗？"],
+          ["A", "Yes. A four-week pilot would reduce risk and give us real user feedback.", "可以。四周试点可以降低风险，并获得真实用户反馈。"],
+          ["B", "Please include that pilot option in the final proposal.", "请在最终方案中加入这个试点选项。"],
+          ["A", "Absolutely. I'll update the proposal and send it over tomorrow.", "当然。我会更新方案并在明天发给您。"]
+        ],
+        phrases: [["Can you see my screen okay?", "您能看清我的屏幕吗？"], ["We can go ahead.", "我们可以开始了。"], ["I'll send it over tomorrow.", "我明天会发给您。"]],
+        practice: "为一种产品或服务介绍价值、实施周期和一个低风险试点方案。",
+        result: "最终方案将增加 <strong>单仓库四周试点</strong>，满足客户降低实施风险的需求。"
+      },
+      {
+        title: "Day 29：紧急风险升级",
+        focus: "场景目标：快速说明事实、影响、已采取行动和需要立即做出的决定。",
+        roles: ["A：Sophia（项目经理）", "B：Michael（业务负责人）"],
+        lines: [
+          ["A", "Michael, have you got five minutes? It's urgent.", "Michael，有五分钟吗？事情比较紧急。"],
+          ["B", "Yes. Come in and close the door.", "有。进来，把门关上。"],
+          ["A", "There's a critical risk to Friday's product launch.", "周五的产品发布存在一个重大风险。"],
+          ["B", "Give me the facts first. What happened?", "先告诉我事实。发生了什么？"],
+          ["A", "The security test found a high-risk issue in the payment module this morning.", "今天早上安全测试在支付模块发现一个高风险问题。"],
+          ["B", "Can the team fix and retest it before Friday?", "团队能在周五前修复并重新测试吗？"],
+          ["A", "The earliest safe date is Monday. Launching Friday would expose customer data.", "最早安全日期是周一。如果周五上线，会使客户数据面临风险。"],
+          ["B", "What options do we have?", "我们有哪些选择？"],
+          ["A", "Delay the full launch to Monday, or launch Friday without the payment feature.", "将完整发布推迟到周一，或周五上线但不启用支付功能。"],
+          ["B", "Recommend one option by 2 p.m. with Legal and Security approval.", "请在下午两点前给出一个建议方案，并获得法务和安全团队批准。"],
+          ["A", "Understood. I'll get both teams on a call right away.", "明白。我马上把两个团队叫到电话会上。"]
+        ],
+        phrases: [["Have you got five minutes?", "有五分钟吗？"], ["It's urgent.", "事情比较紧急。"], ["I'll get everyone on a call.", "我会把大家叫到电话会上。"]],
+        practice: "在 60 秒内说明风险事实、最坏影响、两个选项和决策截止时间。",
+        result: "团队将在 <strong>下午 2 点前</strong> 提交经法务和安全批准的发布建议。"
+      },
+      {
+        title: "Day 30：月度复盘与下月计划",
+        focus: "场景目标：总结成果、识别未完成事项，并制定具体的下月目标。",
+        roles: ["A：Daniel（学习伙伴）", "B：Nina（学习者）"],
+        lines: [
+          ["A", "Well, you made it to Day 30. How does that feel?", "你已经来到第 30 天了。感觉怎么样？"],
+          ["B", "Honestly, pretty good. I didn't think I'd stick with it every day.", "说实话，感觉挺好的。我没想到自己能每天坚持下来。"],
+          ["A", "You've completed 30 business English scenarios. What improved the most?", "你已经完成 30 个商务英语场景。哪方面进步最大？"],
+          ["B", "I can now schedule meetings and give project updates more naturally.", "现在我可以更自然地安排会议和汇报项目进展。"],
+          ["A", "Which situations are still difficult?", "哪些场景仍然比较困难？"],
+          ["B", "Negotiating with suppliers and escalating risks still take me longer.", "与供应商协商和升级风险仍然需要我花更长时间。"],
+          ["A", "What specific goal will you set for next month?", "你会为下个月设定什么具体目标？"],
+          ["B", "I'll practice two negotiation cases each week and lead one English update meeting.", "我每周练习两个协商案例，并主持一次英文进度会。"],
+          ["A", "How will you measure progress?", "你会如何衡量进步？"],
+          ["B", "I'll track whether I can state the issue, propose options, and confirm an action in two minutes.", "我会记录自己能否在两分钟内说明问题、提出选项并确认行动。"],
+          ["A", "That's clear and measurable. Let's check in again in a month.", "这个目标清楚而且可以衡量。我们一个月后再来复盘。"]
+        ],
+        phrases: [["You made it!", "你做到了！"], ["How does that feel?", "感觉怎么样？"], ["Let's check in again.", "我们之后再来复盘。"]],
+        practice: "选出本月最熟练和最困难的各两个场景，写下下月的频率目标和衡量标准。",
+        result: "下月目标：每周练 <strong>两个协商案例</strong>，并主持一次英文进度会。"
       }
     ];
 
     const dayTabs = document.querySelector("#dayTabs");
-    const cards = document.querySelector("#cards");
+    const weekFilter = document.querySelector("#weekFilter");
     const dayTitle = document.querySelector("#dayTitle");
     const dayFocus = document.querySelector("#dayFocus");
+    const roles = document.querySelector("#roles");
+    const dialogueLines = document.querySelector("#dialogueLines");
+    const phrases = document.querySelector("#phrases");
+    const practice = document.querySelector("#practice");
+    const result = document.querySelector("#result");
     const previousDay = document.querySelector("#previousDay");
     const nextDay = document.querySelector("#nextDay");
     let currentDayIndex = 0;
-
-    function getEnglishVoice() {
-      const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
-      return voices.find((voice) => voice.lang === "en-US") || voices.find((voice) => voice.lang.startsWith("en"));
-    }
-
-    function speak(text, rate) {
-      if (!window.speechSynthesis) {
-        alert("当前浏览器不支持朗读功能。");
-        return;
-      }
-
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
-      const voice = getEnglishVoice();
-      utterance.lang = voice ? voice.lang : "en-US";
-      utterance.voice = voice || null;
-      utterance.rate = rate;
-      utterance.pitch = 1;
-      window.speechSynthesis.speak(utterance);
-    }
+    let visibleStart = 0;
+    let visibleEnd = days.length - 1;
 
     function renderTabs() {
-      dayTabs.innerHTML = days.map((day, index) => `
-        <button class="day-tab${index === currentDayIndex ? " is-active" : ""}" data-day="${index}">${day.title.split("：")[0]}</button>
-      `).join("");
+      dayTabs.innerHTML = days.map(function(day, index) {
+        if (index < visibleStart || index > visibleEnd) return "";
+        const activeClass = index === currentDayIndex ? " is-active" : "";
+        return '<button class="day-tab' + activeClass + '" data-day="' + index + '">Day ' + (index + 1) + '</button>';
+      }).join("");
     }
 
     function renderDay(index) {
       currentDayIndex = index;
-      const currentDay = days[currentDayIndex];
-      dayTitle.textContent = currentDay.title;
-      dayFocus.textContent = currentDay.focus;
-      previousDay.disabled = currentDayIndex === 0;
-      nextDay.disabled = currentDayIndex === days.length - 1;
-      cards.innerHTML = currentDay.sentences.map((item, sentenceIndex) => `
-        <article class="card">
-          <div class="meta">
-            <span>第 ${sentenceIndex + 1} 句</span>
-            <span class="tag">${currentDay.tag}</span>
-          </div>
-          <p class="sentence">${item.text}</p>
-          <div class="controls">
-            <button class="speak" data-sentence="${sentenceIndex}" data-rate="0.92">正常朗读</button>
-            <button class="speak secondary" data-sentence="${sentenceIndex}" data-rate="0.68">慢速朗读</button>
-          </div>
-          <div class="block">
-            <h3>读音提示</h3>
-            <p class="pronunciation">${item.pronunciation}</p>
-          </div>
-          <div class="block">
-            <h3>句子翻译</h3>
-            <p class="translation">${item.translation}</p>
-          </div>
-          <div class="block">
-            <h3>重点单词和词块</h3>
-            <ul class="words">
-              ${item.words.map((word) => `<li><strong>${word[0]}</strong><span>${word[1]}</span></li>`).join("")}
-            </ul>
-          </div>
-          <div class="block">
-            <h3>长难句和结构解释</h3>
-            <p class="explain">${item.explain}</p>
-          </div>
-        </article>
-      `).join("");
+      const day = days[index];
+      dayTitle.textContent = day.title;
+      dayFocus.textContent = day.focus;
+      roles.innerHTML = day.roles.map(function(role) {
+        const parts = role.split("（");
+        return "<span><strong>" + parts[0] + "</strong>（" + parts[1] + "</span>";
+      }).join("");
+      dialogueLines.innerHTML = day.lines.map(function(line) {
+        return '<div class="line"><span class="speaker">' + line[0] + '</span><div><p class="english">' + line[1] + '</p><p class="chinese">' + line[2] + '</p></div></div>';
+      }).join("");
+      phrases.innerHTML = day.phrases.map(function(item) {
+        return "<li><strong>" + item[0] + "</strong><span>" + item[1] + "</span></li>";
+      }).join("");
+      practice.textContent = day.practice;
+      result.innerHTML = "<strong>对话结果：</strong>" + day.result;
+      previousDay.disabled = index === visibleStart;
+      nextDay.disabled = index === visibleEnd;
       renderTabs();
+      const activeTab = dayTabs.querySelector(".is-active");
+      if (activeTab) activeTab.scrollIntoView({ block: "nearest", inline: "center" });
     }
 
-    dayTabs.addEventListener("click", (event) => {
+    dayTabs.addEventListener("click", function(event) {
       const button = event.target.closest(".day-tab");
+      if (button) renderDay(Number(button.dataset.day));
+    });
+
+    weekFilter.addEventListener("click", function(event) {
+      const button = event.target.closest(".filter-button");
       if (!button) return;
-      renderDay(Number(button.dataset.day));
+      weekFilter.querySelectorAll(".filter-button").forEach(function(item) {
+        item.classList.toggle("is-active", item === button);
+      });
+      visibleStart = Number(button.dataset.start);
+      visibleEnd = Number(button.dataset.end);
+      renderDay(visibleStart);
     });
 
-    cards.addEventListener("click", (event) => {
-      const button = event.target.closest(".speak");
-      if (!button) return;
-      const sentence = days[currentDayIndex].sentences[Number(button.dataset.sentence)].text;
-      speak(sentence, Number(button.dataset.rate));
+    previousDay.addEventListener("click", function() {
+      if (currentDayIndex > visibleStart) renderDay(currentDayIndex - 1);
     });
 
-    previousDay.addEventListener("click", () => {
-      if (currentDayIndex > 0) renderDay(currentDayIndex - 1);
+    nextDay.addEventListener("click", function() {
+      if (currentDayIndex < visibleEnd) renderDay(currentDayIndex + 1);
     });
-
-    nextDay.addEventListener("click", () => {
-      if (currentDayIndex < days.length - 1) renderDay(currentDayIndex + 1);
-    });
-
-    if (window.speechSynthesis) {
-      window.speechSynthesis.onvoiceschanged = getEnglishVoice;
-    }
 
     renderDay(0);
   </script>
